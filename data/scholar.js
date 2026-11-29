@@ -38,7 +38,7 @@ window.SCHOLAR = {
       "year": 2020
     },
     {
-      "count": 562,
+      "count": 561,
       "year": 2021
     },
     {
@@ -46,11 +46,11 @@ window.SCHOLAR = {
       "year": 2022
     },
     {
-      "count": 490,
+      "count": 491,
       "year": 2023
     },
     {
-      "count": 592,
+      "count": 593,
       "year": 2024
     },
     {
@@ -58,7 +58,7 @@ window.SCHOLAR = {
       "year": 2025
     },
     {
-      "count": 720,
+      "count": 721,
       "year": 2026
     }
   ],
@@ -71,8 +71,8 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5626,
-      "recent": 3812
+      "all": 5627,
+      "recent": 3814
     },
     "h_index": {
       "all": 41,
@@ -88,7 +88,7 @@ window.SCHOLAR = {
   "publications": [
     {
       "authors": "MZ Rodriguez, CH Comin, D Casanova, OM Bruno, DR Amancio, ...",
-      "citations": 987,
+      "citations": 988,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2509939591200642660",
       "paper_url": "https://doi.org/10.1371/journal.pone.0210236",
       "title": "Clustering algorithms: A comparative approach",
@@ -108,7 +108,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio, CH Comin, D Casanova, G Travieso, OM Bruno, ...",
-      "citations": 319,
+      "citations": 318,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5251232088675018309,9647129443986067881,7834447352100958408,10456774680092516225",
       "paper_url": "https://doi.org/10.1371/journal.pone.0094137",
       "title": "A systematic comparison of supervised classifiers",
@@ -567,6 +567,16 @@ window.SCHOLAR = {
       "year": 2019
     },
     {
+      "authors": "A Vital Jr, FN Silva, ON Oliveira Jr, DR Amancio",
+      "citations": 22,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13511594028787993997",
+      "paper_url": "https://doi.org/10.1016/j.physa.2025.130789",
+      "title": "Predicting citation impact of research papers using GPT and other text embeddings",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:kz9GbA2Ns4gC",
+      "venue": "Physica A: Statistical Mechanics and its Applications 674, 130789",
+      "year": 2025
+    },
+    {
       "authors": "ACM Brito, FN Silva, DR Amancio",
       "citations": 22,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7010384496427551436",
@@ -605,16 +615,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:blknAaTinKkC",
       "venue": "Nonlinear Processes in Geophysics 21 (6), 1127-1132",
       "year": 2014
-    },
-    {
-      "authors": "A Vital Jr, FN Silva, ON Oliveira Jr, DR Amancio",
-      "citations": 21,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13511594028787993997",
-      "paper_url": "https://doi.org/10.1016/j.physa.2025.130789",
-      "title": "Predicting citation impact of research papers using GPT and other text embeddings",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:kz9GbA2Ns4gC",
-      "venue": "Physica A: Statistical Mechanics and its Applications 674, 130789",
-      "year": 2025
     },
     {
       "authors": "DR Amancio, ON Oliveira Jr, LF Costa",
@@ -1419,5 +1419,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-11-28T13:26:21Z"
+  "updated_at": "2026-11-29T13:40:32Z"
 };
