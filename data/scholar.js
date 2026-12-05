@@ -54,11 +54,11 @@ window.SCHOLAR = {
       "year": 2024
     },
     {
-      "count": 836,
+      "count": 835,
       "year": 2025
     },
     {
-      "count": 729,
+      "count": 736,
       "year": 2026
     }
   ],
@@ -71,11 +71,11 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5636,
-      "recent": 3823
+      "all": 5642,
+      "recent": 3829
     },
     "h_index": {
-      "all": 41,
+      "all": 42,
       "recent": 26
     },
     "i10_index": {
@@ -88,7 +88,7 @@ window.SCHOLAR = {
   "publications": [
     {
       "authors": "MZ Rodriguez, CH Comin, D Casanova, OM Bruno, DR Amancio, ...",
-      "citations": 992,
+      "citations": 993,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2509939591200642660",
       "paper_url": "https://doi.org/10.1371/journal.pone.0210236",
       "title": "Clustering algorithms: A comparative approach",
@@ -98,7 +98,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, ...",
-      "citations": 979,
+      "citations": 981,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7240387186576415045,2689030618436194712,2125681537794154538",
       "paper_url": "https://doi.org/10.1145/3447755",
       "title": "Principal component analysis: A natural approach to data exploration",
@@ -168,7 +168,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "HF de Arruda, FN Silva, LF Costa, DR Amancio",
-      "citations": 96,
+      "citations": 95,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11320777401507767973",
       "paper_url": "https://doi.org/10.1016/j.ins.2017.08.091",
       "title": "Knowledge acquisition: A complex networks approach",
@@ -208,7 +208,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "CH Comin, T Peron, FN Silva, DR Amancio, FA Rodrigues, LF Costa",
-      "citations": 81,
+      "citations": 82,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3900009399712267932",
       "paper_url": "https://doi.org/10.1016/j.physrep.2020.03.002",
       "title": "Complex systems: Features, similarity and connectivity",
@@ -498,7 +498,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "EA Correa Jr, DR Amancio",
-      "citations": 41,
+      "citations": 42,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4156525389764174247",
       "paper_url": "https://doi.org/10.1016/j.physa.2019.02.032",
       "title": "Word sense induction using word embeddings and community detection in complex networks",
@@ -518,7 +518,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio, ON Oliveira Jr, LF Costa",
-      "citations": 35,
+      "citations": 36,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9274441440122993825",
       "paper_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.742.5141",
       "title": "Using complex networks to quantify consistency in the use of words",
@@ -708,7 +708,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DA Bezerra, FN Silva, DR Amancio",
-      "citations": 12,
+      "citations": 13,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15260054581949198025",
       "paper_url": "https://doi.org/10.1016/j.joi.2026.101791",
       "title": "Leveraging GANs for citation intent classification and its impact on citation network analysis",
@@ -1077,12 +1077,22 @@ window.SCHOLAR = {
       "year": 2012
     },
     {
+      "authors": "DA Bezerra, DR Amancio",
+      "citations": 0,
+      "cites_url": null,
+      "paper_url": "https://arxiv.org/abs/2611.39517",
+      "title": "Does an LLM Need the Citation Sentence? A Field-Ablation Study of Zero-and Few-Shot Citation Intent Classification",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:HtEfBTGE9r8C",
+      "venue": "arXiv preprint arXiv:2611.39517",
+      "year": 2026
+    },
+    {
       "authors": "RP Gouveia, TC Silva, DR Amancio",
       "citations": 0,
       "cites_url": null,
       "paper_url": "https://arxiv.org/abs/2604.09827",
       "title": "Auditing automated research assessment: an interpretable machine learning approach to validate funding criteria",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:9pM33mqn1YgC",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&cstart=100&pagesize=100&citation_for_view=WHdCNq0AAAAJ:9pM33mqn1YgC",
       "venue": "arXiv preprint arXiv:2604.09827",
       "year": 2026
     },
@@ -1419,5 +1429,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-04T05:27:53Z"
+  "updated_at": "2026-12-05T13:37:52Z"
 };
