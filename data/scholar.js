@@ -54,11 +54,11 @@ window.SCHOLAR = {
       "year": 2024
     },
     {
-      "count": 835,
+      "count": 834,
       "year": 2025
     },
     {
-      "count": 736,
+      "count": 742,
       "year": 2026
     }
   ],
@@ -71,8 +71,8 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5642,
-      "recent": 3829
+      "all": 5647,
+      "recent": 3834
     },
     "h_index": {
       "all": 42,
@@ -88,7 +88,7 @@ window.SCHOLAR = {
   "publications": [
     {
       "authors": "MZ Rodriguez, CH Comin, D Casanova, OM Bruno, DR Amancio, ...",
-      "citations": 993,
+      "citations": 994,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2509939591200642660",
       "paper_url": "https://doi.org/10.1371/journal.pone.0210236",
       "title": "Clustering algorithms: A comparative approach",
@@ -98,7 +98,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, ...",
-      "citations": 981,
+      "citations": 982,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7240387186576415045,2689030618436194712,2125681537794154538",
       "paper_url": "https://doi.org/10.1145/3447755",
       "title": "Principal component analysis: A natural approach to data exploration",
@@ -168,7 +168,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "HF de Arruda, FN Silva, LF Costa, DR Amancio",
-      "citations": 95,
+      "citations": 96,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11320777401507767973",
       "paper_url": "https://doi.org/10.1016/j.ins.2017.08.091",
       "title": "Knowledge acquisition: A complex networks approach",
@@ -288,7 +288,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio",
-      "citations": 63,
+      "citations": 64,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10204848905931018149",
       "paper_url": "https://doi.org/10.1088/1742-5468/2015/03/p03005",
       "title": "Authorship recognition via fluctuation analysis of network topology and word intermittency",
@@ -477,6 +477,16 @@ window.SCHOLAR = {
       "year": 2012
     },
     {
+      "authors": "ACM Brito, FN Silva, DR Amancio",
+      "citations": 44,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6063222262705198838",
+      "paper_url": "https://doi.org/10.1371/journal.pone.0229928",
+      "title": "A complex network approach to political analysis: Application to the Brazilian Chamber of Deputies",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:tS2w5q8j5-wC",
+      "venue": "Plos one 15 (3), e0229928",
+      "year": 2020
+    },
+    {
       "authors": "DR Amancio, ON Oliveira Jr, L da F. Costa",
       "citations": 44,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=791782598734885262",
@@ -485,16 +495,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:maZDTaKrznsC",
       "venue": "Scientometrics 102 (1), 465-485",
       "year": 2015
-    },
-    {
-      "authors": "ACM Brito, FN Silva, DR Amancio",
-      "citations": 43,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6063222262705198838",
-      "paper_url": "https://doi.org/10.1371/journal.pone.0229928",
-      "title": "A complex network approach to political analysis: Application to the Brazilian Chamber of Deputies",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:tS2w5q8j5-wC",
-      "venue": "Plos one 15 (3), e0229928",
-      "year": 2020
     },
     {
       "authors": "EA Correa Jr, DR Amancio",
@@ -1429,5 +1429,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-06T13:50:41Z"
+  "updated_at": "2026-12-07T15:57:38Z"
 };
