@@ -30,7 +30,7 @@ window.SCHOLAR = {
       "year": 2018
     },
     {
-      "count": 330,
+      "count": 335,
       "year": 2019
     },
     {
@@ -38,7 +38,7 @@ window.SCHOLAR = {
       "year": 2020
     },
     {
-      "count": 561,
+      "count": 562,
       "year": 2021
     },
     {
@@ -54,11 +54,11 @@ window.SCHOLAR = {
       "year": 2024
     },
     {
-      "count": 834,
+      "count": 832,
       "year": 2025
     },
     {
-      "count": 742,
+      "count": 744,
       "year": 2026
     }
   ],
@@ -71,8 +71,8 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5647,
-      "recent": 3834
+      "all": 5653,
+      "recent": 3835
     },
     "h_index": {
       "all": 42,
@@ -158,7 +158,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio, EG Altmann, D Rybski, ON Oliveira Jr, LF Costa",
-      "citations": 100,
+      "citations": 101,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8690567468559703950",
       "paper_url": "https://doi.org/10.1371/journal.pone.0067310",
       "title": "Probing the statistical properties of unknown texts: application to the Voynich manuscript",
@@ -218,7 +218,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio",
-      "citations": 79,
+      "citations": 80,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15322803313287115488",
       "paper_url": "https://doi.org/10.1371/journal.pone.0118394",
       "title": "Probing the topological properties of complex networks modeling short written texts",
@@ -298,7 +298,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio, EG Altmann, ON Oliveira Jr, LF Costa",
-      "citations": 63,
+      "citations": 64,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=347307475809053732",
       "paper_url": "https://hdl.handle.net/11858/00-001M-0000-0029-8B9A-5",
       "title": "Comparing intermittency and network measurements of words and their dependence on authorship",
@@ -315,6 +315,16 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:_B80troHkn4C",
       "venue": "Physica A: Statistical Mechanics and its Applications 562, 125344",
       "year": 2021
+    },
+    {
+      "authors": "LB dos Santos, EA Corrêa Jr, ON Oliveira Jr, DR Amancio, LL Mansur, ...",
+      "citations": 57,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1355051919057594048",
+      "paper_url": "https://arxiv.org/abs/1704.08088",
+      "title": "Enriching complex networks with word embeddings for detecting mild cognitive impairment from speech transcripts",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:5ugPr518TE4C",
+      "venue": "arXiv preprint arXiv:1704.08088",
+      "year": 2017
     },
     {
       "authors": "DR Amancio, MGV Nunes, ON Oliveira Jr, TAS Pardo, L Antiqueira, ...",
@@ -337,14 +347,14 @@ window.SCHOLAR = {
       "year": 2019
     },
     {
-      "authors": "LB dos Santos, EA Corrêa Jr, ON Oliveira Jr, DR Amancio, LL Mansur, ...",
-      "citations": 56,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1355051919057594048",
-      "paper_url": "https://arxiv.org/abs/1704.08088",
-      "title": "Enriching complex networks with word embeddings for detecting mild cognitive impairment from speech transcripts",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:5ugPr518TE4C",
-      "venue": "arXiv preprint arXiv:1704.08088",
-      "year": 2017
+      "authors": "C Akimushkin, DR Amancio, ON Oliveira Jr",
+      "citations": 55,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=360301669281111994",
+      "paper_url": "https://doi.org/10.1016/j.physa.2017.12.054",
+      "title": "On the role of words in the network structure of texts: Application to authorship attribution",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:f2IySw72cVMC",
+      "venue": "Physica A: Statistical Mechanics and its Applications 495, 49-58",
+      "year": 2018
     },
     {
       "authors": "MP Viana, DR Amancio, LF Costa",
@@ -357,14 +367,14 @@ window.SCHOLAR = {
       "year": 2013
     },
     {
-      "authors": "C Akimushkin, DR Amancio, ON Oliveira Jr",
+      "authors": "DR Amancio, SM Aluisio, ON Oliveira Jr, LF Costa",
       "citations": 54,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=360301669281111994",
-      "paper_url": "https://doi.org/10.1016/j.physa.2017.12.054",
-      "title": "On the role of words in the network structure of texts: Application to authorship attribution",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:f2IySw72cVMC",
-      "venue": "Physica A: Statistical Mechanics and its Applications 495, 49-58",
-      "year": 2018
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6238035411913694368",
+      "paper_url": "https://doi.org/10.1209/0295-5075/100/58002",
+      "title": "Complex networks analysis of language complexity",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:WF5omc3nYNoC",
+      "venue": "Europhysics Letters 100 (5), 58002",
+      "year": 2012
     },
     {
       "authors": "TC Silva, PVB Wilhelm, DR Amancio",
@@ -375,16 +385,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:MLfJN-KU85MC",
       "venue": "Physica A: Statistical Mechanics and its Applications 649, 129977",
       "year": 2024
-    },
-    {
-      "authors": "DR Amancio, SM Aluisio, ON Oliveira Jr, LF Costa",
-      "citations": 53,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6238035411913694368",
-      "paper_url": "https://doi.org/10.1209/0295-5075/100/58002",
-      "title": "Complex networks analysis of language complexity",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:WF5omc3nYNoC",
-      "venue": "Europhysics Letters 100 (5), 58002",
-      "year": 2012
     },
     {
       "authors": "DR Amancio, ON Oliveira Jr, L da Fontoura Costa",
@@ -1429,5 +1429,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-07T15:57:38Z"
+  "updated_at": "2026-12-08T15:47:32Z"
 };
