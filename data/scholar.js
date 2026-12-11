@@ -50,7 +50,7 @@ window.SCHOLAR = {
       "year": 2023
     },
     {
-      "count": 594,
+      "count": 595,
       "year": 2024
     },
     {
@@ -58,7 +58,7 @@ window.SCHOLAR = {
       "year": 2025
     },
     {
-      "count": 741,
+      "count": 750,
       "year": 2026
     }
   ],
@@ -71,8 +71,8 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5647,
-      "recent": 3834
+      "all": 5657,
+      "recent": 3844
     },
     "h_index": {
       "all": 42,
@@ -88,7 +88,7 @@ window.SCHOLAR = {
   "publications": [
     {
       "authors": "MZ Rodriguez, CH Comin, D Casanova, OM Bruno, DR Amancio, ...",
-      "citations": 994,
+      "citations": 996,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2509939591200642660",
       "paper_url": "https://doi.org/10.1371/journal.pone.0210236",
       "title": "Clustering algorithms: A comparative approach",
@@ -98,7 +98,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, ...",
-      "citations": 982,
+      "citations": 984,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7240387186576415045,2689030618436194712,2125681537794154538",
       "paper_url": "https://doi.org/10.1145/3447755",
       "title": "Principal component analysis: A natural approach to data exploration",
@@ -108,7 +108,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio, CH Comin, D Casanova, G Travieso, OM Bruno, ...",
-      "citations": 318,
+      "citations": 319,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5251232088675018309,9647129443986067881,7834447352100958408,10456774680092516225",
       "paper_url": "https://doi.org/10.1371/journal.pone.0094137",
       "title": "A systematic comparison of supervised classifiers",
@@ -168,7 +168,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "HF de Arruda, FN Silva, LF Costa, DR Amancio",
-      "citations": 96,
+      "citations": 95,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11320777401507767973",
       "paper_url": "https://doi.org/10.1016/j.ins.2017.08.091",
       "title": "Knowledge acquisition: A complex networks approach",
@@ -178,7 +178,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "EA Correa Jr, AA Lopes, DR Amancio",
-      "citations": 93,
+      "citations": 94,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11657359326352094813,2864916806152591538",
       "paper_url": "https://doi.org/10.1016/j.ins.2018.02.047",
       "title": "Word sense disambiguation: A complex network approach",
@@ -208,7 +208,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "CH Comin, T Peron, FN Silva, DR Amancio, FA Rodrigues, LF Costa",
-      "citations": 82,
+      "citations": 81,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3900009399712267932",
       "paper_url": "https://doi.org/10.1016/j.physrep.2020.03.002",
       "title": "Complex systems: Features, similarity and connectivity",
@@ -357,6 +357,16 @@ window.SCHOLAR = {
       "year": 2013
     },
     {
+      "authors": "TC Silva, PVB Wilhelm, DR Amancio",
+      "citations": 54,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15986383655788540964",
+      "paper_url": "https://doi.org/10.1016/j.physa.2024.129977",
+      "title": "Machine learning and economic forecasting: The role of international trade networks",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:MLfJN-KU85MC",
+      "venue": "Physica A: Statistical Mechanics and its Applications 649, 129977",
+      "year": 2024
+    },
+    {
       "authors": "C Akimushkin, DR Amancio, ON Oliveira Jr",
       "citations": 54,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=360301669281111994",
@@ -365,16 +375,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:f2IySw72cVMC",
       "venue": "Physica A: Statistical Mechanics and its Applications 495, 49-58",
       "year": 2018
-    },
-    {
-      "authors": "TC Silva, PVB Wilhelm, DR Amancio",
-      "citations": 53,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15986383655788540964",
-      "paper_url": "https://doi.org/10.1016/j.physa.2024.129977",
-      "title": "Machine learning and economic forecasting: The role of international trade networks",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:MLfJN-KU85MC",
-      "venue": "Physica A: Statistical Mechanics and its Applications 649, 129977",
-      "year": 2024
     },
     {
       "authors": "DR Amancio, SM Aluisio, ON Oliveira Jr, LF Costa",
@@ -508,7 +508,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "JCMC Silva, RP Gouveia, KMC Zielinski, MCF Oliveira, DR Amancio, ...",
-      "citations": 39,
+      "citations": 40,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16865880095456224329",
       "paper_url": "https://doi.org/10.1021/acsami.5c08837",
       "title": "AI-assisted tools for scientific review writing: Opportunities and cautions",
@@ -647,6 +647,16 @@ window.SCHOLAR = {
       "year": 2020
     },
     {
+      "authors": "HF de Arruda, SM Reia, FN Silva, DR Amancio, L da Fontoura Costa",
+      "citations": 16,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9492153484206023147,16057665171105103542",
+      "paper_url": "https://doi.org/10.1016/j.physa.2022.127387",
+      "title": "Finding contrasting patterns in rhythmic properties between prose and poetry",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:_Re3VWB3Y0AC",
+      "venue": "Physica A: Statistical Mechanics and its Applications 598, 127387",
+      "year": 2022
+    },
+    {
       "authors": "TC Silva, DR Amancio, BM Tabak",
       "citations": 16,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10014603236367121087,14424325130412605072",
@@ -687,18 +697,8 @@ window.SCHOLAR = {
       "year": 2011
     },
     {
-      "authors": "HF de Arruda, SM Reia, FN Silva, DR Amancio, L da Fontoura Costa",
-      "citations": 15,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9492153484206023147,16057665171105103542",
-      "paper_url": "https://doi.org/10.1016/j.physa.2022.127387",
-      "title": "Finding contrasting patterns in rhythmic properties between prose and poetry",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:_Re3VWB3Y0AC",
-      "venue": "Physica A: Statistical Mechanics and its Applications 598, 127387",
-      "year": 2022
-    },
-    {
       "authors": "J Klarak, ACM Brito, LF Moreira, FN Silva, DR Amancio, R Andok, ...",
-      "citations": 14,
+      "citations": 15,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13685477885108443390",
       "paper_url": "https://doi.org/10.1016/j.ijbiomac.2025.141565",
       "title": "Using network analysis and large-language models to obtain a landscape of the literature on dressing materials for wound healing: The predominance of chitosan and other …",
@@ -708,12 +708,22 @@ window.SCHOLAR = {
     },
     {
       "authors": "DA Bezerra, FN Silva, DR Amancio",
-      "citations": 13,
+      "citations": 14,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15260054581949198025",
       "paper_url": "https://doi.org/10.1016/j.joi.2026.101791",
       "title": "Leveraging GANs for citation intent classification and its impact on citation network analysis",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:xtoqd-5pKcoC",
       "venue": "Journal of Informetrics 20 (2), 101791",
+      "year": 2026
+    },
+    {
+      "authors": "JL Franco, MVM Neto, FAN Verri, DR Amancio",
+      "citations": 12,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6467507089484462144",
+      "paper_url": "https://doi.org/10.1016/j.physa.2026.131318",
+      "title": "Graph machine learning for flight delay prediction due to holding manouver",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:i2xiXl-TujoC",
+      "venue": "Physica A: Statistical Mechanics and its Applications, 131318",
       "year": 2026
     },
     {
@@ -725,16 +735,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:k8Z6L05lTy4C",
       "venue": "Scientometrics 129 (7), 3599-3623",
       "year": 2024
-    },
-    {
-      "authors": "JL Franco, MVM Neto, FAN Verri, DR Amancio",
-      "citations": 11,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6467507089484462144",
-      "paper_url": "https://doi.org/10.1016/j.physa.2026.131318",
-      "title": "Graph machine learning for flight delay prediction due to holding manouver",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:i2xiXl-TujoC",
-      "venue": "Physica A: Statistical Mechanics and its Applications, 131318",
-      "year": 2026
     },
     {
       "authors": "JV Tohalino, DR Amancio",
@@ -1429,5 +1429,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-10T20:00:03Z"
+  "updated_at": "2026-12-11T21:13:04Z"
 };
