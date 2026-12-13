@@ -30,7 +30,7 @@ window.SCHOLAR = {
       "year": 2018
     },
     {
-      "count": 330,
+      "count": 329,
       "year": 2019
     },
     {
@@ -42,11 +42,11 @@ window.SCHOLAR = {
       "year": 2021
     },
     {
-      "count": 608,
+      "count": 607,
       "year": 2022
     },
     {
-      "count": 490,
+      "count": 491,
       "year": 2023
     },
     {
@@ -58,7 +58,7 @@ window.SCHOLAR = {
       "year": 2025
     },
     {
-      "count": 750,
+      "count": 757,
       "year": 2026
     }
   ],
@@ -71,8 +71,8 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5657,
-      "recent": 3844
+      "all": 5664,
+      "recent": 3851
     },
     "h_index": {
       "all": 42,
@@ -98,7 +98,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, ...",
-      "citations": 984,
+      "citations": 986,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7240387186576415045,2689030618436194712,2125681537794154538",
       "paper_url": "https://doi.org/10.1145/3447755",
       "title": "Principal component analysis: A natural approach to data exploration",
@@ -168,7 +168,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "HF de Arruda, FN Silva, LF Costa, DR Amancio",
-      "citations": 95,
+      "citations": 96,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11320777401507767973",
       "paper_url": "https://doi.org/10.1016/j.ins.2017.08.091",
       "title": "Knowledge acquisition: A complex networks approach",
@@ -208,7 +208,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "CH Comin, T Peron, FN Silva, DR Amancio, FA Rodrigues, LF Costa",
-      "citations": 81,
+      "citations": 82,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3900009399712267932",
       "paper_url": "https://doi.org/10.1016/j.physrep.2020.03.002",
       "title": "Complex systems: Features, similarity and connectivity",
@@ -317,6 +317,16 @@ window.SCHOLAR = {
       "year": 2021
     },
     {
+      "authors": "HF de Arruda, VQ Marinho, LF Costa, DR Amancio",
+      "citations": 57,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6283195980122461738,8630419604909724927",
+      "paper_url": "https://doi.org/10.1016/j.ipm.2018.12.008",
+      "title": "Paragraph-based representation of texts: A complex networks approach",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:XiSMed-E-HIC",
+      "venue": "Information Processing & Management 56 (3), 479-494",
+      "year": 2019
+    },
+    {
       "authors": "DR Amancio, MGV Nunes, ON Oliveira Jr, TAS Pardo, L Antiqueira, ...",
       "citations": 57,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15658359651924795589",
@@ -325,16 +335,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:u5HHmVD_uO8C",
       "venue": "Physica A: Statistical Mechanics and its Applications 390 (1), 131-142",
       "year": 2011
-    },
-    {
-      "authors": "HF de Arruda, VQ Marinho, LF Costa, DR Amancio",
-      "citations": 56,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6283195980122461738,8630419604909724927",
-      "paper_url": "https://doi.org/10.1016/j.ipm.2018.12.008",
-      "title": "Paragraph-based representation of texts: A complex networks approach",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:XiSMed-E-HIC",
-      "venue": "Information Processing & Management 56 (3), 479-494",
-      "year": 2019
     },
     {
       "authors": "LB dos Santos, EA Corrêa Jr, ON Oliveira Jr, DR Amancio, LL Mansur, ...",
@@ -387,6 +387,16 @@ window.SCHOLAR = {
       "year": 2012
     },
     {
+      "authors": "H Ferraz de Arruda, F Nascimento Silva, V Queiroz Marinho, ...",
+      "citations": 51,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3142903707997534265,14906114549293636348",
+      "paper_url": "https://doi.org/10.1093/comnet/cnx023",
+      "title": "Representation of texts as complex networks: a mesoscopic approach",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:b0M2c_1WBrUC",
+      "venue": "Journal of Complex Networks 6 (1), 125-144",
+      "year": 2018
+    },
+    {
       "authors": "DR Amancio, ON Oliveira Jr, L da Fontoura Costa",
       "citations": 51,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15411530663427582778",
@@ -395,16 +405,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:W7OEmFMy1HYC",
       "venue": "Journal of informetrics 6 (3), 427-434",
       "year": 2012
-    },
-    {
-      "authors": "H Ferraz de Arruda, F Nascimento Silva, V Queiroz Marinho, ...",
-      "citations": 50,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3142903707997534265,14906114549293636348",
-      "paper_url": "https://doi.org/10.1093/comnet/cnx023",
-      "title": "Representation of texts as complex networks: a mesoscopic approach",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:b0M2c_1WBrUC",
-      "venue": "Journal of Complex Networks 6 (1), 125-144",
-      "year": 2018
     },
     {
       "authors": "TC Silva, DR Amancio",
@@ -647,6 +647,16 @@ window.SCHOLAR = {
       "year": 2020
     },
     {
+      "authors": "FN Silva, A Tandon, DR Amancio, A Flammini, F Menczer, S Milojević, ...",
+      "citations": 17,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12006954240860519162,11577477511106057046",
+      "paper_url": "https://doi.org/10.1162/qss_a_00070",
+      "title": "Recency predicts bursts in the evolution of author citations",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:tkaPQYYpVKoC",
+      "venue": "Quantitative Science Studies 1 (3), 1298-1308",
+      "year": 2020
+    },
+    {
       "authors": "HF de Arruda, SM Reia, FN Silva, DR Amancio, L da Fontoura Costa",
       "citations": 16,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9492153484206023147,16057665171105103542",
@@ -675,16 +685,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:ZuybSZzF8UAC",
       "venue": "Scientometrics 126 (5), 4255-4275",
       "year": 2021
-    },
-    {
-      "authors": "FN Silva, A Tandon, DR Amancio, A Flammini, F Menczer, S Milojević, ...",
-      "citations": 16,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12006954240860519162,11577477511106057046",
-      "paper_url": "https://doi.org/10.1162/qss_a_00070",
-      "title": "Recency predicts bursts in the evolution of author citations",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:tkaPQYYpVKoC",
-      "venue": "Quantitative Science Studies 1 (3), 1298-1308",
-      "year": 2020
     },
     {
       "authors": "DR Amancio, ON Oliveira Jr, LF Costa",
@@ -1429,5 +1429,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-12T19:57:30Z"
+  "updated_at": "2026-12-13T19:22:03Z"
 };
