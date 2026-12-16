@@ -46,19 +46,19 @@ window.SCHOLAR = {
       "year": 2022
     },
     {
-      "count": 491,
+      "count": 489,
       "year": 2023
     },
     {
-      "count": 595,
+      "count": 596,
       "year": 2024
     },
     {
-      "count": 834,
+      "count": 819,
       "year": 2025
     },
     {
-      "count": 757,
+      "count": 781,
       "year": 2026
     }
   ],
@@ -71,8 +71,8 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5664,
-      "recent": 3851
+      "all": 5672,
+      "recent": 3859
     },
     "h_index": {
       "all": 42,
@@ -88,7 +88,7 @@ window.SCHOLAR = {
   "publications": [
     {
       "authors": "MZ Rodriguez, CH Comin, D Casanova, OM Bruno, DR Amancio, ...",
-      "citations": 996,
+      "citations": 998,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2509939591200642660",
       "paper_url": "https://doi.org/10.1371/journal.pone.0210236",
       "title": "Clustering algorithms: A comparative approach",
@@ -98,7 +98,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, ...",
-      "citations": 986,
+      "citations": 988,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7240387186576415045,2689030618436194712,2125681537794154538",
       "paper_url": "https://doi.org/10.1145/3447755",
       "title": "Principal component analysis: A natural approach to data exploration",
@@ -128,7 +128,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "EA Corrêa Jr, FN Silva, LF Costa, DR Amancio",
-      "citations": 134,
+      "citations": 135,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14735079182095585767",
       "paper_url": "https://doi.org/10.1016/j.joi.2017.03.003",
       "title": "Patterns of authors contribution in scientific manuscripts",
@@ -188,7 +188,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "JV Tohalino, DR Amancio",
-      "citations": 90,
+      "citations": 91,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6583882925608265609",
       "paper_url": "https://doi.org/10.1016/j.physa.2018.03.013",
       "title": "Extractive multi-document summarization using multilayer networks",
@@ -208,7 +208,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "CH Comin, T Peron, FN Silva, DR Amancio, FA Rodrigues, LF Costa",
-      "citations": 82,
+      "citations": 83,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3900009399712267932",
       "paper_url": "https://doi.org/10.1016/j.physrep.2020.03.002",
       "title": "Complex systems: Features, similarity and connectivity",
@@ -427,6 +427,16 @@ window.SCHOLAR = {
       "year": 2016
     },
     {
+      "authors": "HF de Arruda, LF Costa, DR Amancio",
+      "citations": 49,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12341169821857263036",
+      "paper_url": "https://doi.org/10.1063/1.4954215",
+      "title": "Topic segmentation via community detection in complex networks",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:M05iB0D1s5AC",
+      "venue": "Chaos: An Interdisciplinary Journal of Nonlinear Science 26 (6)",
+      "year": 2016
+    },
+    {
       "authors": "J Machicao, EA Corrêa Jr, GHB Miranda, DR Amancio, OM Bruno",
       "citations": 48,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4275297824694337897",
@@ -435,16 +445,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:4OULZ7Gr8RgC",
       "venue": "PloS one 13 (3), e0193703",
       "year": 2018
-    },
-    {
-      "authors": "HF de Arruda, LF Costa, DR Amancio",
-      "citations": 48,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12341169821857263036",
-      "paper_url": "https://doi.org/10.1063/1.4954215",
-      "title": "Topic segmentation via community detection in complex networks",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:M05iB0D1s5AC",
-      "venue": "Chaos: An Interdisciplinary Journal of Nonlinear Science 26 (6)",
-      "year": 2016
     },
     {
       "authors": "DR Amancio, ON Oliveira Jr, LF Costa",
@@ -1429,5 +1429,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-14T21:23:26Z"
+  "updated_at": "2026-12-16T00:39:06Z"
 };
