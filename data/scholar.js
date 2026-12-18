@@ -38,11 +38,11 @@ window.SCHOLAR = {
       "year": 2020
     },
     {
-      "count": 561,
+      "count": 562,
       "year": 2021
     },
     {
-      "count": 607,
+      "count": 606,
       "year": 2022
     },
     {
@@ -50,7 +50,7 @@ window.SCHOLAR = {
       "year": 2023
     },
     {
-      "count": 596,
+      "count": 597,
       "year": 2024
     },
     {
@@ -58,7 +58,7 @@ window.SCHOLAR = {
       "year": 2025
     },
     {
-      "count": 781,
+      "count": 780,
       "year": 2026
     }
   ],
@@ -88,7 +88,7 @@ window.SCHOLAR = {
   "publications": [
     {
       "authors": "MZ Rodriguez, CH Comin, D Casanova, OM Bruno, DR Amancio, ...",
-      "citations": 998,
+      "citations": 999,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2509939591200642660",
       "paper_url": "https://doi.org/10.1371/journal.pone.0210236",
       "title": "Clustering algorithms: A comparative approach",
@@ -178,7 +178,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "EA Correa Jr, AA Lopes, DR Amancio",
-      "citations": 94,
+      "citations": 93,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11657359326352094813,2864916806152591538",
       "paper_url": "https://doi.org/10.1016/j.ins.2018.02.047",
       "title": "Word sense disambiguation: A complex network approach",
@@ -1429,5 +1429,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-17T11:11:46Z"
+  "updated_at": "2026-12-18T10:44:01Z"
 };
