@@ -30,7 +30,7 @@ window.SCHOLAR = {
       "year": 2018
     },
     {
-      "count": 329,
+      "count": 330,
       "year": 2019
     },
     {
@@ -58,7 +58,7 @@ window.SCHOLAR = {
       "year": 2025
     },
     {
-      "count": 780,
+      "count": 787,
       "year": 2026
     }
   ],
@@ -71,8 +71,8 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5672,
-      "recent": 3859
+      "all": 5682,
+      "recent": 3866
     },
     "h_index": {
       "all": 42,
@@ -88,7 +88,7 @@ window.SCHOLAR = {
   "publications": [
     {
       "authors": "MZ Rodriguez, CH Comin, D Casanova, OM Bruno, DR Amancio, ...",
-      "citations": 999,
+      "citations": 1001,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2509939591200642660",
       "paper_url": "https://doi.org/10.1371/journal.pone.0210236",
       "title": "Clustering algorithms: A comparative approach",
@@ -98,7 +98,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, ...",
-      "citations": 988,
+      "citations": 990,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7240387186576415045,2689030618436194712,2125681537794154538",
       "paper_url": "https://doi.org/10.1145/3447755",
       "title": "Principal component analysis: A natural approach to data exploration",
@@ -158,7 +158,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio, EG Altmann, D Rybski, ON Oliveira Jr, LF Costa",
-      "citations": 100,
+      "citations": 102,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8690567468559703950",
       "paper_url": "https://doi.org/10.1371/journal.pone.0067310",
       "title": "Probing the statistical properties of unknown texts: application to the Voynich manuscript",
@@ -178,7 +178,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "EA Correa Jr, AA Lopes, DR Amancio",
-      "citations": 93,
+      "citations": 95,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11657359326352094813,2864916806152591538",
       "paper_url": "https://doi.org/10.1016/j.ins.2018.02.047",
       "title": "Word sense disambiguation: A complex network approach",
@@ -347,6 +347,16 @@ window.SCHOLAR = {
       "year": 2017
     },
     {
+      "authors": "C Akimushkin, DR Amancio, ON Oliveira Jr",
+      "citations": 55,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=360301669281111994",
+      "paper_url": "https://doi.org/10.1016/j.physa.2017.12.054",
+      "title": "On the role of words in the network structure of texts: Application to authorship attribution",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:f2IySw72cVMC",
+      "venue": "Physica A: Statistical Mechanics and its Applications 495, 49-58",
+      "year": 2018
+    },
+    {
       "authors": "MP Viana, DR Amancio, LF Costa",
       "citations": 55,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4448468418459095885",
@@ -365,16 +375,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:MLfJN-KU85MC",
       "venue": "Physica A: Statistical Mechanics and its Applications 649, 129977",
       "year": 2024
-    },
-    {
-      "authors": "C Akimushkin, DR Amancio, ON Oliveira Jr",
-      "citations": 54,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=360301669281111994",
-      "paper_url": "https://doi.org/10.1016/j.physa.2017.12.054",
-      "title": "On the role of words in the network structure of texts: Application to authorship attribution",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:f2IySw72cVMC",
-      "venue": "Physica A: Statistical Mechanics and its Applications 495, 49-58",
-      "year": 2018
     },
     {
       "authors": "DR Amancio, SM Aluisio, ON Oliveira Jr, LF Costa",
@@ -528,7 +528,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio",
-      "citations": 31,
+      "citations": 32,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4543714659606783472",
       "paper_url": "https://doi.org/10.1209/0295-5075/114/58005",
       "title": "Network analysis of named entity co-occurrences in written texts",
@@ -1077,12 +1077,22 @@ window.SCHOLAR = {
       "year": 2012
     },
     {
+      "authors": "B Zheng, A Brito, FN Silva, S Sikdar, DR Amancio, S Fortunato",
+      "citations": 0,
+      "cites_url": null,
+      "paper_url": "https://arxiv.org/abs/2612.23885",
+      "title": "Quantifying and predicting independence in scientific careers",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:a9-T7VOCCH8C",
+      "venue": "arXiv preprint arXiv:2612.23885",
+      "year": 2026
+    },
+    {
       "authors": "DA Bezerra, DR Amancio",
       "citations": 0,
       "cites_url": null,
       "paper_url": "https://arxiv.org/abs/2611.39517",
       "title": "Does an LLM Need the Citation Sentence? A Field-Ablation Study of Zero-and Few-Shot Citation Intent Classification",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:HtEfBTGE9r8C",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&cstart=100&pagesize=100&citation_for_view=WHdCNq0AAAAJ:HtEfBTGE9r8C",
       "venue": "arXiv preprint arXiv:2611.39517",
       "year": 2026
     },
@@ -1429,5 +1439,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-18T10:44:01Z"
+  "updated_at": "2026-12-19T10:14:57Z"
 };
