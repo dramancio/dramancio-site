@@ -46,11 +46,11 @@ window.SCHOLAR = {
       "year": 2022
     },
     {
-      "count": 490,
+      "count": 489,
       "year": 2023
     },
     {
-      "count": 596,
+      "count": 597,
       "year": 2024
     },
     {
@@ -58,7 +58,7 @@ window.SCHOLAR = {
       "year": 2025
     },
     {
-      "count": 792,
+      "count": 797,
       "year": 2026
     }
   ],
@@ -71,8 +71,8 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5689,
-      "recent": 3873
+      "all": 5694,
+      "recent": 3878
     },
     "h_index": {
       "all": 42,
@@ -98,7 +98,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, ...",
-      "citations": 991,
+      "citations": 995,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7240387186576415045,2689030618436194712,2125681537794154538",
       "paper_url": "https://doi.org/10.1145/3447755",
       "title": "Principal component analysis: A natural approach to data exploration",
@@ -108,7 +108,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio, CH Comin, D Casanova, G Travieso, OM Bruno, ...",
-      "citations": 319,
+      "citations": 320,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5251232088675018309,9647129443986067881,7834447352100958408,10456774680092516225",
       "paper_url": "https://doi.org/10.1371/journal.pone.0094137",
       "title": "A systematic comparison of supervised classifiers",
@@ -347,16 +347,6 @@ window.SCHOLAR = {
       "year": 2017
     },
     {
-      "authors": "TC Silva, PVB Wilhelm, DR Amancio",
-      "citations": 55,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15986383655788540964",
-      "paper_url": "https://doi.org/10.1016/j.physa.2024.129977",
-      "title": "Machine learning and economic forecasting: The role of international trade networks",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:MLfJN-KU85MC",
-      "venue": "Physica A: Statistical Mechanics and its Applications 649, 129977",
-      "year": 2024
-    },
-    {
       "authors": "C Akimushkin, DR Amancio, ON Oliveira Jr",
       "citations": 55,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=360301669281111994",
@@ -375,6 +365,16 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:ufrVoPGSRksC",
       "venue": "Journal of Informetrics 7 (2), 371-378",
       "year": 2013
+    },
+    {
+      "authors": "TC Silva, PVB Wilhelm, DR Amancio",
+      "citations": 54,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15986383655788540964",
+      "paper_url": "https://doi.org/10.1016/j.physa.2024.129977",
+      "title": "Machine learning and economic forecasting: The role of international trade networks",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:MLfJN-KU85MC",
+      "venue": "Physica A: Statistical Mechanics and its Applications 649, 129977",
+      "year": 2024
     },
     {
       "authors": "DR Amancio, SM Aluisio, ON Oliveira Jr, LF Costa",
@@ -908,7 +908,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "GD da Silva, FN Silva, HF de Arruda, BC e Souza, LF Costa, DR Amancio",
-      "citations": 5,
+      "citations": 6,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8348000222936195073,8465547049594018456",
       "paper_url": "https://doi.org/10.1371/journal.pone.0302070",
       "title": "Using full-text content to characterize and identify best seller books: A study of early 20th-century literature",
@@ -1439,5 +1439,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-21T12:11:51Z"
+  "updated_at": "2026-12-22T11:59:35Z"
 };
