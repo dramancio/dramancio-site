@@ -50,7 +50,7 @@ window.SCHOLAR = {
       "year": 2023
     },
     {
-      "count": 596,
+      "count": 597,
       "year": 2024
     },
     {
@@ -58,7 +58,7 @@ window.SCHOLAR = {
       "year": 2025
     },
     {
-      "count": 796,
+      "count": 807,
       "year": 2026
     }
   ],
@@ -71,8 +71,8 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5692,
-      "recent": 3876
+      "all": 5704,
+      "recent": 3888
     },
     "h_index": {
       "all": 42,
@@ -88,7 +88,7 @@ window.SCHOLAR = {
   "publications": [
     {
       "authors": "MZ Rodriguez, CH Comin, D Casanova, OM Bruno, DR Amancio, ...",
-      "citations": 1000,
+      "citations": 1004,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2509939591200642660",
       "paper_url": "https://doi.org/10.1371/journal.pone.0210236",
       "title": "Clustering algorithms: A comparative approach",
@@ -98,7 +98,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, ...",
-      "citations": 995,
+      "citations": 998,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7240387186576415045,2689030618436194712,2125681537794154538",
       "paper_url": "https://doi.org/10.1145/3447755",
       "title": "Principal component analysis: A natural approach to data exploration",
@@ -148,7 +148,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "C Akimushkin, DR Amancio, ON Oliveira Jr",
-      "citations": 106,
+      "citations": 107,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9984745474200859662",
       "paper_url": "https://doi.org/10.1371/journal.pone.0170527",
       "title": "Text authorship identified using the dynamics of word co-occurrence networks",
@@ -158,7 +158,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio, EG Altmann, D Rybski, ON Oliveira Jr, LF Costa",
-      "citations": 102,
+      "citations": 103,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8690567468559703950",
       "paper_url": "https://doi.org/10.1371/journal.pone.0067310",
       "title": "Probing the statistical properties of unknown texts: application to the Voynich manuscript",
@@ -508,7 +508,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "JCMC Silva, RP Gouveia, KMC Zielinski, MCF Oliveira, DR Amancio, ...",
-      "citations": 40,
+      "citations": 41,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16865880095456224329",
       "paper_url": "https://doi.org/10.1021/acsami.5c08837",
       "title": "AI-assisted tools for scientific review writing: Opportunities and cautions",
@@ -867,6 +867,16 @@ window.SCHOLAR = {
       "year": 2022
     },
     {
+      "authors": "GD da Silva, FN Silva, HF de Arruda, BC e Souza, LF Costa, DR Amancio",
+      "citations": 7,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8348000222936195073,8465547049594018456",
+      "paper_url": "https://doi.org/10.1371/journal.pone.0302070",
+      "title": "Using full-text content to characterize and identify best seller books: A study of early 20th-century literature",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:lmc2jWPfTJgC",
+      "venue": "PloS one 19 (4), e0302070",
+      "year": 2024
+    },
+    {
       "authors": "L Guerreiro, FN Silva, DR Amancio",
       "citations": 7,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18248594318760997650",
@@ -905,16 +915,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:2osOgNQ5qMEC",
       "venue": "Proceedings of TextGraphs-5-2010 Workshop on Graph-based Methods for Natural …",
       "year": 2010
-    },
-    {
-      "authors": "GD da Silva, FN Silva, HF de Arruda, BC e Souza, LF Costa, DR Amancio",
-      "citations": 6,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8348000222936195073,8465547049594018456",
-      "paper_url": "https://doi.org/10.1371/journal.pone.0302070",
-      "title": "Using full-text content to characterize and identify best seller books: A study of early 20th-century literature",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:lmc2jWPfTJgC",
-      "venue": "PloS one 19 (4), e0302070",
-      "year": 2024
     },
     {
       "authors": "DR Amancio",
@@ -1067,6 +1067,16 @@ window.SCHOLAR = {
       "year": 2020
     },
     {
+      "authors": "DR Amancio, E Altmann, D Rybski, ON Oliveira Junior",
+      "citations": 1,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1921643370304077207",
+      "paper_url": null,
+      "title": "Probing the statistical properties of unknown texts",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:9Nmd_mFXekcC",
+      "venue": "Livro de Resumos",
+      "year": 2013
+    },
+    {
       "authors": "DR Amancio, ON Oliveira Jr, LF Costa",
       "citations": 1,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2397583334316778557",
@@ -1082,7 +1092,7 @@ window.SCHOLAR = {
       "cites_url": null,
       "paper_url": "https://arxiv.org/abs/2612.23885",
       "title": "Quantifying and predicting independence in scientific careers",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:a9-T7VOCCH8C",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&cstart=100&pagesize=100&citation_for_view=WHdCNq0AAAAJ:a9-T7VOCCH8C",
       "venue": "arXiv preprint arXiv:2612.23885",
       "year": 2026
     },
@@ -1297,16 +1307,6 @@ window.SCHOLAR = {
       "year": 2014
     },
     {
-      "authors": "DR Amancio, E Altmann, D Rybski, ON Oliveira Junior",
-      "citations": 0,
-      "cites_url": null,
-      "paper_url": null,
-      "title": "Probing the statistical properties of unknown texts",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&cstart=100&pagesize=100&citation_for_view=WHdCNq0AAAAJ:9Nmd_mFXekcC",
-      "venue": "Livro de Resumos",
-      "year": 2013
-    },
-    {
       "authors": "DR Amancio, ON Oliveira Junior, LF Costa",
       "citations": 0,
       "cites_url": null,
@@ -1439,5 +1439,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-24T11:52:41Z"
+  "updated_at": "2026-12-25T11:45:22Z"
 };
