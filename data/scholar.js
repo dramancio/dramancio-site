@@ -46,7 +46,7 @@ window.SCHOLAR = {
       "year": 2022
     },
     {
-      "count": 490,
+      "count": 489,
       "year": 2023
     },
     {
@@ -54,11 +54,11 @@ window.SCHOLAR = {
       "year": 2024
     },
     {
-      "count": 821,
+      "count": 822,
       "year": 2025
     },
     {
-      "count": 806,
+      "count": 808,
       "year": 2026
     }
   ],
@@ -71,8 +71,8 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5706,
-      "recent": 3889
+      "all": 5708,
+      "recent": 3891
     },
     "h_index": {
       "all": 42,
@@ -128,7 +128,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "EA Corrêa Jr, FN Silva, LF Costa, DR Amancio",
-      "citations": 135,
+      "citations": 136,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14735079182095585767",
       "paper_url": "https://doi.org/10.1016/j.joi.2017.03.003",
       "title": "Patterns of authors contribution in scientific manuscripts",
@@ -347,16 +347,6 @@ window.SCHOLAR = {
       "year": 2017
     },
     {
-      "authors": "TC Silva, PVB Wilhelm, DR Amancio",
-      "citations": 55,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15986383655788540964",
-      "paper_url": "https://doi.org/10.1016/j.physa.2024.129977",
-      "title": "Machine learning and economic forecasting: The role of international trade networks",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:MLfJN-KU85MC",
-      "venue": "Physica A: Statistical Mechanics and its Applications 649, 129977",
-      "year": 2024
-    },
-    {
       "authors": "C Akimushkin, DR Amancio, ON Oliveira Jr",
       "citations": 55,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=360301669281111994",
@@ -375,6 +365,16 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:ufrVoPGSRksC",
       "venue": "Journal of Informetrics 7 (2), 371-378",
       "year": 2013
+    },
+    {
+      "authors": "TC Silva, PVB Wilhelm, DR Amancio",
+      "citations": 54,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15986383655788540964",
+      "paper_url": "https://doi.org/10.1016/j.physa.2024.129977",
+      "title": "Machine learning and economic forecasting: The role of international trade networks",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:MLfJN-KU85MC",
+      "venue": "Physica A: Statistical Mechanics and its Applications 649, 129977",
+      "year": 2024
     },
     {
       "authors": "DR Amancio, SM Aluisio, ON Oliveira Jr, LF Costa",
@@ -467,6 +467,16 @@ window.SCHOLAR = {
       "year": 2015
     },
     {
+      "authors": "ACM Brito, FN Silva, DR Amancio",
+      "citations": 46,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6063222262705198838",
+      "paper_url": "https://doi.org/10.1371/journal.pone.0229928",
+      "title": "A complex network approach to political analysis: Application to the Brazilian Chamber of Deputies",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:tS2w5q8j5-wC",
+      "venue": "Plos one 15 (3), e0229928",
+      "year": 2020
+    },
+    {
       "authors": "DR Amancio, ON Oliveira Jr, LF Costa",
       "citations": 45,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9343863210295829271",
@@ -475,16 +485,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:Y0pCki6q_DkC",
       "venue": "Europhysics Letters 99 (4), 48002",
       "year": 2012
-    },
-    {
-      "authors": "ACM Brito, FN Silva, DR Amancio",
-      "citations": 44,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6063222262705198838",
-      "paper_url": "https://doi.org/10.1371/journal.pone.0229928",
-      "title": "A complex network approach to political analysis: Application to the Brazilian Chamber of Deputies",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:tS2w5q8j5-wC",
-      "venue": "Plos one 15 (3), e0229928",
-      "year": 2020
     },
     {
       "authors": "DR Amancio, ON Oliveira Jr, L da F. Costa",
@@ -1439,5 +1439,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-26T11:15:09Z"
+  "updated_at": "2026-12-27T11:21:48Z"
 };
