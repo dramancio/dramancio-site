@@ -8,7 +8,7 @@
   /* Points along each line, to keep the label off the lines that are lit. */
   var S = lines.map(function (l) {
     var q = l.getAttribute("d").match(/-?[\d.]+/g).map(Number), r = [];
-    for (var t = 0; t <= 1.0001; t += 1 / 48) { var u = 1 - t; r.push([u * u * q[0] + 2 * u * t * q[2] + t * t * q[4], u * u * q[1] + 2 * u * t * q[3] + t * t * q[5]]); }
+    for (var t = 0; t <= 1.0001; t += 1 / 48) { var u = 1 - t; if (q.length > 6) { r.push([0, 1].map(function (k) { return u * u * u * q[k] + 3 * u * u * t * q[2 + k] + 3 * u * t * t * q[4 + k] + t * t * t * q[6 + k]; })); continue; } r.push([u * u * q[0] + 2 * u * t * q[2] + t * t * q[4], u * u * q[1] + 2 * u * t * q[3] + t * t * q[5]]); }
     return r;
   });
   /* Puts the label in the nearest free spot: off lit dots, lit lines, the header text and the menu. */

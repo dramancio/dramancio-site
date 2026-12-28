@@ -168,3 +168,6 @@ html:root{--bg:#191b1e;--ink:#d0d0cd;--mut:#a0a3a6;--link:#e2e2df;--rule:#3a3d41
 html .net-tip{background:none;color:var(--link);font-size:15px;padding:2px 4px;text-shadow:-2px -2px 3px var(--bg),-2px 0px 3px var(--bg),-2px 2px 3px var(--bg),0px -2px 3px var(--bg),0px 0px 3px var(--bg),0px 2px 3px var(--bg),2px -2px 3px var(--bg),2px 0px 3px var(--bg),2px 2px 3px var(--bg)}html .net-tip span{color:#b9bcbf}
 .net-cites{display:none}
 @media(min-width:1001px){.net-cites{display:block;position:absolute;right:0;top:50%;transform:translateY(-50%);font:400 14px/1.3 var(--ui);color:#b9bcbf;white-space:nowrap;pointer-events:none}.net-cites b{font-weight:600;color:var(--link);font-variant-numeric:tabular-nums}.net-cites[hidden]{display:none}}
+
+/* Bundled links: the author's own, and those between communities */
+.net-svg .mine{opacity:.36}.net-svg .mix{opacity:.3}.net-svg .mine,.net-svg .mix{transition:opacity .15s}.net-svg.on .mine,.net-svg.on .mix{opacity:1}
