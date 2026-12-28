@@ -174,3 +174,13 @@ html .net-tip{background:none;color:var(--link);font-size:15px;padding:2px 4px;t
 
 /* Whole network visible, beside the name */
 @media(min-width:1001px){.net{left:max(calc(50% + 20px),700px);right:max(12px,calc(50% - 708px))}.net-svg{-webkit-mask-image:none;mask-image:none}.mast{padding-top:44px;padding-bottom:30px}}
+
+/* Figure: blue and grey lit; the curve under the mouse takes the place of the blue one */
+.fig{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}.fig-small{display:none}
+@media(max-width:640px){.fig-wide{display:none}.fig-small{display:block}}
+.fig text{pointer-events:none}.fig .b,.fig .l{transition:fill-opacity .2s,opacity .2s}
+.fig .b{fill-opacity:.4;stroke:transparent;stroke-width:8;pointer-events:all;cursor:pointer}.fig .l{opacity:.82;cursor:pointer}.fig .l rect{pointer-events:all}
+.fig .b.none{fill-opacity:.75}.fig .b.fall{fill-opacity:.95}.fig .l.none,.fig .l.fall{opacity:1}
+.fig:has(.y10:hover) .b.fall,.fig:has(.y15:hover) .b.fall,.fig:has(.y20:hover) .b.fall,.fig:has(.y25:hover) .b.fall{fill-opacity:.4}.fig:has(.y10:hover) .l.fall,.fig:has(.y15:hover) .l.fall,.fig:has(.y20:hover) .l.fall,.fig:has(.y25:hover) .l.fall{opacity:.82}
+.fig:has(.y10:hover) .b.y10,.fig:has(.y15:hover) .b.y15,.fig:has(.y20:hover) .b.y20,.fig:has(.y25:hover) .b.y25,.fig:has(.fall:hover) .b.fall{fill-opacity:.95}.fig:has(.y10:hover) .l.y10,.fig:has(.y15:hover) .l.y15,.fig:has(.y20:hover) .l.y20,.fig:has(.y25:hover) .l.y25,.fig:has(.fall:hover) .l.fall{opacity:1}
+@media(prefers-reduced-motion:reduce){.fig .b,.fig .l{transition:none}}
