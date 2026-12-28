@@ -36,9 +36,9 @@
     tip.style.left = best[1] + scrollX + "px"; tip.style.top = best[2] + scrollY + "px";
   }
   /* Papers and citations with each person, counted from the Google Scholar data loaded by the page. */
-  /* FULL: authors that Google Scholar hides behind "..." in long lists. */
+  /* FULL: authors that Google Scholar hides behind "..." in long lists; newer papers bring them in authors_full. */
   var FULL = {"Clustering algorithms: A comparative approach": ["LF Costa", "FA Rodrigues"], "Principal component analysis: A natural approach to data exploration": ["LF Costa"], "A systematic comparison of supervised classifiers": ["FA Rodrigues", "LF Costa"], "Complex networks analysis of manual and machine translations": ["MGV Nunes"], "Using metrics from complex networks to evaluate machine translation": ["LF Costa"], "Enriching complex networks with word embeddings for detecting mild cognitive impairment from speech transcripts": ["SM Aluisio"], "Representation of texts as complex networks: a mesoscopic approach": ["DR Amancio", "LF Costa"], "AI-assisted tools for scientific review writing: Opportunities and cautions": ["OM Bruno", "ON Oliveira Jr"], "Correlations between climate network and relief data": ["J Kurths"], "Recency predicts bursts in the evolution of author citations": ["S Fortunato"], "Using network analysis and large-language models to obtain a landscape of the literature on dressing materials for wound healing: The predominance of chitosan and other …": ["MCF Oliveira", "M Bardosova", "ON Oliveira Jr"], "Redes complexas no processamento de língua natural do português": ["ON Oliveira Jr"]};
-  var data = window.SCHOLAR || {}, pubs = (data.publications || []).map(function (p) { return [p.authors.split(",").map(function (a) { return a.trim(); }).concat(FULL[p.title] || []), +p.citations || 0]; });
+  var data = window.SCHOLAR || {}, pubs = (data.publications || []).map(function (p) { return [(p.authors_full || p.authors).split(",").map(function (a) { return a.trim(); }).concat(FULL[p.title] || []), +p.citations || 0]; });
   /* Joint papers only: theses listed with the student as sole author are left out. */
   var mine = dots.filter(function (d) { return d.dataset.me; })[0].dataset.a.split("|").concat("TTJDR Amancio");
   pubs = pubs.filter(function (p) { return p[0].some(function (x) { return mine.indexOf(x) >= 0; }); });

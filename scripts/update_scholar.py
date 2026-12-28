@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fetch the Google Scholar profile and write data/scholar.js.
 
-Run weekly by .github/workflows/update-scholar.yml. Google Scholar blocks most
+Run daily by .github/workflows/update-scholar.yml. Google Scholar blocks most
 requests coming from cloud servers, so when the SERPAPI_KEY environment variable
 is set the profile is read through SerpAPI (https://serpapi.com); otherwise the
 Scholar page is fetched directly. The data file is only overwritten when the new
@@ -13,6 +13,8 @@ import os
 import re
 import sys
 import time
+import unicodedata
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin
@@ -297,6 +299,120 @@ def add_paper_links(pubs, previous):
     print(f"Direct paper links: {found} of {len(pubs)}.")
 
 
+# --- Complete author lists --------------------------------------------------
+# Scholar cuts long author lists with "...". The full list comes from Crossref or
+# OpenAlex and is saved in "authors_full". It is accepted only when the authors
+# that Scholar does show match the start of that list, in the same order.
+# Lists found in earlier runs are reused.
+
+CUT = re.compile(r"\.\.\.|\u2026")
+PARTICLES = {"da", "de", "do", "dos", "das", "e", "di", "del", "van", "von"}
+SUFFIXES = {"jr", "junior", "filho", "neto"}
+
+
+def split_authors(text):
+    return [a.strip() for a in (text or "").split(",") if a.strip() and not CUT.search(a)]
+
+
+def name_key(name):
+    """'Luciano da F. Costa' and 'LF Costa' -> ('costa', 'lf')"""
+    plain = unicodedata.normalize("NFD", name).encode("ascii", "ignore").decode()
+    words = [w for w in re.split(r"[\s.\-]+", plain) if w]
+    while len(words) > 2 and words[-1].lower() in SUFFIXES:
+        words.pop()
+    if not words:
+        return "", ""
+    initials = ""
+    for w in words[:-1]:
+        if w in PARTICLES:
+            continue
+        initials += w if w.isupper() and len(w) <= 4 else w[0]
+    return words[-1].lower(), initials.lower()
+
+
+def same_person(a, b):
+    (last_a, ini_a), (last_b, ini_b) = name_key(a), name_key(b)
+    if not last_a or last_a != last_b or ini_a[:1] != ini_b[:1]:
+        return False
+    short, long_ = sorted((ini_a, ini_b), key=len)
+    rest = iter(long_)
+    return all(c in rest for c in short)
+
+
+def scholar_name(name, known):
+    """Spelling used most often in the profile, or initials + surname for new people."""
+    for spelling, _ in known.most_common():
+        if same_person(name, spelling):
+            return spelling
+    words = name.replace(".", " ").split()
+    return "".join(w[0].upper() for w in words[:-1] if w.lower() not in PARTICLES) + " " + words[-1] if len(words) > 1 else name
+
+
+def crossref_names(item):
+    return [clean(f"{a.get('given', '')} {a.get('family') or a.get('name') or ''}") for a in item.get("author") or []]
+
+
+def openalex_names(work):
+    return [clean((a.get("author") or {}).get("display_name")) for a in work.get("authorships") or []]
+
+
+def author_candidates(session, pub):
+    def get(url, params=None):
+        try:
+            resp = session.get(url, params=params, headers=API_HEADERS, timeout=30)
+            time.sleep(0.3)
+            return resp.json() if resp.status_code == 200 else {}
+        except (requests.RequestException, ValueError):
+            return {}
+
+    doi = re.search(r"doi\.org/(10\..+)$", pub.get("paper_url") or "")
+    arxiv = re.search(r"arxiv\.org/abs/([\d.]+)", pub.get("paper_url") or "")
+    if doi:
+        yield crossref_names(get(f"{CROSSREF_URL}/{doi.group(1)}").get("message") or {})
+    if doi or arxiv:
+        full = doi.group(1) if doi else f"10.48550/arXiv.{arxiv.group(1)}"
+        yield openalex_names(get(f"{OPENALEX_URL}/https://doi.org/{full}"))
+    title = pub["title"]
+    found = get(CROSSREF_URL, {"query.bibliographic": title, "query.author": "Amancio", "rows": 3, "select": "DOI,title,subtitle,author"})
+    for item in (found.get("message") or {}).get("items") or []:
+        if title_sim(title, " ".join((item.get("title") or []) + (item.get("subtitle") or []))) >= MIN_TITLE_SIM:
+            yield crossref_names(item)
+    found = get(OPENALEX_URL, {"search": title, "per_page": 5, "select": "title,authorships"})
+    for work in found.get("results") or []:
+        if title_sim(title, work.get("title")) >= MIN_TITLE_SIM:
+            yield openalex_names(work)
+
+
+def complete_authors(session, pub, known):
+    shown = split_authors(pub["authors"])
+    for names in author_candidates(session, pub):
+        names = [n for n in names if n]
+        if shown and len(names) > len(shown) and all(same_person(a, b) for a, b in zip(shown, names)):
+            return ", ".join(shown + [scholar_name(n, known) for n in names[len(shown):]])
+    return None
+
+
+def add_full_authors(pubs, previous):
+    done = {citation_key(p.get("url")): p for p in (previous or {}).get("publications") or [] if p.get("authors_full")}
+    known = Counter(a for p in pubs for a in split_authors(p["authors"]))
+    session = requests.Session()
+    cut = [p for p in pubs if CUT.search(p["authors"])]
+    for pub in cut:
+        old = done.get(citation_key(pub["url"]))
+        try:
+            if old and old.get("authors") == pub["authors"]:
+                pub["authors_full"] = old["authors_full"]
+            else:
+                full = complete_authors(session, pub, known)
+                if full:
+                    pub["authors_full"] = full
+        except Exception as exc:  # never lose the daily update because of this step
+            print(f"::warning::Author list not completed: {exc}")
+        if not pub.get("authors_full"):
+            print(f"::warning::Author list still cut: {pub['title']}")
+    print(f"Complete author lists: {sum(bool(p.get('authors_full')) for p in cut)} of {len(cut)}.")
+
+
 # --- Output -----------------------------------------------------------------
 
 def load_previous():
@@ -334,6 +450,7 @@ def main():
             raise Blocked(f"Publication count dropped from {old} to {len(unique)}")
 
     add_paper_links(unique, previous)
+    add_full_authors(unique, previous)
 
     data = {
         "source": "Google Scholar",
