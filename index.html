@@ -61,26 +61,30 @@
   <article class="card highlight" aria-labelledby="new-pub-title">
     <div class="highlight-tag">
       <span class="badge">New publication</span>
-      <span class="muted small"><em>Journal of Informetrics</em> · 2026</span>
+      <span class="muted small"><em>arXiv preprint</em> · 2026</span>
     </div>
-    <h2 id="new-pub-title">Not all citations are equal: teaching AI to read why scientists cite</h2>
+    <h2 id="new-pub-title">When do scientists start leading their own ideas?</h2>
     <div class="highlight-body">
-      <p>Citations are the currency of science. They show how ideas spread, and they feed the indicators used to evaluate papers, researchers and institutions. But a citation can mean very different things: a paper may be cited as background, because its method was used, or to compare results. Counting every citation the same way hides that difference.</p>
-      <p>We built a compact AI model, based on generative adversarial networks (GANs), that reads the sentence around a citation and identifies its intent. It matches state-of-the-art accuracy with far fewer parameters, so it is cheaper to run at scale. Applying it to a large network of arXiv papers, we found that which papers look most central changes significantly depending on which kinds of citations are counted, especially for papers that bridge different fields.</p>
-      <p class="why"><strong>Why it matters.</strong> Rankings of papers and researchers often rely on raw citation counts. This work shows that those rankings depend on <em>why</em> papers are cited, and offers an efficient tool to take citation intent into account: a step toward fairer, more meaningful research evaluation.</p>
+      <p>Most scientists begin their careers carrying out work designed by others. At some point, many start to contribute the key ideas and lead the projects themselves. This step matters for jobs, grants and careers, but, to our knowledge, it had not been followed at scale before.</p>
+      <p>We traced it across 569,468 long scientific careers, estimating the role each author played in each paper. More than 20% of scientists never become independent, and fewer than 10% do so within ten years of their first paper. Independence has become easier to reach over time, life scientists get there more often than social scientists, and highly cited scientists get there earlier. In recent generations, men and women follow nearly the same path. Signals from the first years of activity already help to predict who will reach lasting independence.</p>
+      <p class="why"><strong>Why it matters.</strong> Independence is a common criterion for hiring and funding. Showing <em>when</em> it usually happens, and how much this varies between fields, can support fairer expectations for early-career researchers.</p>
     </div>
+    <figure class="hl-fig">
+      <picture>
+        <source media="(max-width: 640px)" srcset="assets/independence-mobile.svg">
+        <img src="assets/independence.svg" width="1040" height="620" alt="Six career paths over 30 active years. 9.2% of scientists move into leading roles after about 10 years, 12.8% after about 15, 14.7% after about 20 and 14.2% after about 25 to 30. 3.8% rise and then decline, and 45.3% show no sustained independence.">
+      </picture>
+      <figcaption><strong>Six paths to scientific independence.</strong> Each thin line stands for 0.5% of scientists, and each group follows its average path in the study (10,000 careers of 30 active years, started between 1988 and 1992). Adapted from Figure 1 of the paper.</figcaption>
+    </figure>
     <div class="highlight-foot">
       <div class="orig small muted">
         <span class="orig-label">Original article</span>
-        <span>D. A. Bezerra, F. N. Silva, D. R. Amancio</span>
-        <span>“Leveraging GANs for citation intent classification and its impact on citation network analysis.”</span>
-        <span><em>Journal of Informetrics</em> 20(2), 101791 (2026).</span>
+        <span>B. Zheng, A. C. M. Brito, F. N. Silva, S. Sikdar, D. R. Amancio, S. Fortunato</span>
+        <span>“Quantifying and predicting independence in scientific careers.”</span>
+        <span><em>arXiv preprint</em> arXiv:2612.23885 (2026).</span>
       </div>
       <div class="actions">
-        <a class="btn soft" href="https://www.sciencedirect.com/science/article/pii/S1751157726000246" target="_blank" rel="noopener">Read the paper</a>
-        <a class="btn" href="https://arxiv.org/abs/2505.21162" target="_blank" rel="noopener">
-          <svg class="arxiv-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 4l14 16M19 4l-5.6 6.4M10.6 13.6 5 20" fill="none" stroke="#b31b1b" stroke-width="2.6" stroke-linecap="round"/></svg>
-          arXiv</a>
+        <a class="btn soft" href="https://arxiv.org/abs/2612.23885" target="_blank" rel="noopener">Read the paper on arXiv</a>
       </div>
     </div>
   </article>

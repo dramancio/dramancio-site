@@ -1,10 +1,22 @@
 // Accessible summaries written for dramancio.com (not generated automatically).
 // Keys are Google Scholar citation ids. Add new papers here on request.
 window.SUMMARIES = {
+   "0izLItjtcgwC" : {
+      "s" : "This Master's dissertation analyzes voting in both houses of the Brazilian Congress. The Senate behaves differently from the Chamber of Deputies, the topic of a bill strongly influences how members vote, and network measurements can accurately predict party switching in recent years. Twitter data up to 2015, in contrast, was not a good proxy for voting.",
+      "w" : "It helps political scientists and citizens better understand what drives the behavior of parties and elected representatives."
+   },
+   "1qzjygNMrQYC" : {
+      "s" : "Where does one topic end and the next begin in a text? This Master's dissertation builds networks from semantic relations between words or sentences to find these boundaries. Combining earlier network models with modern language processing methods performed considerably better than the existing network baseline.",
+      "w" : "Splitting texts by topic makes long documents easier to search, organize and summarize."
+   },
    "1yQoGdGgb4wC" : {
       "arxiv" : "https://arxiv.org/abs/2007.12028",
       "s" : "Learning can be seen as exploring a network of concepts linked by their relationships. We systematically compared how fast knowledge is acquired under different network structures and exploration strategies. Learning curves have the same overall shape but different speeds, and very different networks can produce nearly identical curves.",
       "w" : "Different learning strategies can lead to the same performance, which has implications for education and for reconstructing networks from observed behavior."
+   },
+   "2osOgNQ5qMEC" : {
+      "s" : "We represented texts expressing positive and negative opinions as networks and measured properties such as connectivity, clustering and shortest paths. These measurements separated the two groups, and machine learning algorithms recovered 70% of the negative opinions, even without optimizing the classification.",
+      "w" : "It shows that opinion leaves traces in the structure of a text, and not only in the words it uses."
    },
    "35N4QoGY0k4C" : {
       "arxiv" : "https://arxiv.org/abs/1506.09107",
@@ -50,6 +62,10 @@ window.SUMMARIES = {
       "s" : "We modeled texts as networks and showed that the local structure around an ambiguous word helps identify which meaning is being used. Hierarchical connectivity and clustering were the most informative features, and the approach outperformed simple methods in half of the cases.",
       "w" : "It reveals a link between the structure of texts and the meaning of words."
    },
+   "AvfA0Oy_GE0C" : {
+      "s" : "Short scientific texts, such as titles and abstracts, offer little information for traditional language processing methods. This PhD thesis combines language processing, complex networks and bibliometrics to extract keywords from papers and to classify research grants.",
+      "w" : "It shows that combining text, network structure and citation patterns helps to extract useful information from short scientific texts."
+   },
    "BwyfMAYsbu0C" : {
       "s" : "We built a bird's-eye view of research on materials applications by combining citation networks with simple natural language processing. Energy-related materials (such as batteries and catalysis), organic and flexible electronics, and nanomedicine stand out as major topics, with energy materials and organic electronics also having the highest impact.",
       "w" : "The approach gives researchers a quick, up-to-date map of a vast and fast-moving field."
@@ -86,6 +102,15 @@ window.SUMMARIES = {
       "s" : "Word networks are usually built from entire books. We tested whether short pieces of text also carry meaningful network patterns, analyzing samples from 50 novels. Most measurements are stable even for short texts, and well-chosen samples identify authors about as well as whole books.",
       "w" : "It shows network methods can be applied to short texts, widening their practical use."
    },
+   "GtLg2Ama23sC" : {
+      "s" : "This book chapter, written in Portuguese, introduces complex networks and shows how they are used to process Portuguese texts, in tasks such as summarization, sentiment analysis, fake news detection, translation assessment and medical diagnosis from speech transcripts. It also uses similarity networks to map the main themes of research on Portuguese language processing.",
+      "w" : "It is an accessible entry point in Portuguese, and it argues that networks remain valuable for structural analysis, interpretability and visualization even though large language models perform better in many tasks."
+   },
+   "HtEfBTGE9r8C" : {
+      "arxiv" : "https://arxiv.org/abs/2611.39517",
+      "s" : "Can a large language model tell why a paper cites another without seeing the citation sentence? We tested eight open-weight models while varying the information they received. Removing the sentence hurt every model, adding abstracts and author lists helped inconsistently, and reasoning models were much slower without being more accurate. Smaller models fine-tuned for the task still beat every prompt we tried.",
+      "w" : "It offers practical guidance for large-scale citation analysis: keep the citation sentence, and use prompting mainly when no labeled data is available."
+   },
    "ILKRHgRFtOwC" : {
       "arxiv" : "https://arxiv.org/abs/2206.15190",
       "s" : "Many sequences, such as words in a text, are produced by an agent moving over a hidden network. We rebuilt networks from such sequences and used machine learning to identify both the hidden network's structure and the agent's way of moving. Among 16 combinations of structure and dynamics, the method reached 87% accuracy even when fewer than 40% of the nodes had been visited.",
@@ -95,6 +120,10 @@ window.SUMMARIES = {
       "arxiv" : "https://arxiv.org/abs/1005.3063",
       "s" : "Good practice says authors should cite the papers most related to their work and search the literature systematically. Comparing texts as networks in datasets from arXiv and the Web of Science, we found that neither recommendation is followed in practice: reference lists often miss the most similar papers.",
       "w" : "Since citations are used to evaluate researchers and journals, biased referencing practices directly affect fairness in science."
+   },
+   "J-pR_7NvFogC" : {
+      "s" : "This Master's dissertation extends the networks used to recognize the author of a text, exploring new representations and the way function words are connected. Its main contribution, called labelled motifs, combines small network patterns with traditional language features, and was tested on authorship attribution and on the identification of translated texts.",
+      "w" : "It shows that network and traditional features work better together, and helps explain what characterizes a writing style."
    },
    "J_g5lzvAfSwC" : {
       "arxiv" : "https://arxiv.org/abs/1504.02162",
@@ -133,10 +162,23 @@ window.SUMMARIES = {
       "s" : "A commentary on a review of how complex networks are used to study human language. It discusses how network analysis can advance practical language-processing tasks.",
       "w" : "It points to directions for turning network models of language into useful applications."
    },
+   "NXb4pA-qfm4C" : {
+      "s" : "This PhD thesis studies academic success from several angles: how interdisciplinarity relates to visibility and performance, how much researchers' indicators depend on their top collaborator, how two chemistry journals developed over time, and how online views of PLoS ONE articles evolve.",
+      "w" : "It broadens the view of scientific success beyond simple citation counts, by also considering collaboration, interdisciplinarity and online attention."
+   },
+   "P5F9QuxV20EC" : {
+      "arxiv" : "https://arxiv.org/abs/1705.10415",
+      "s" : "We represented books as networks connecting parts of the narrative that share content, even when they are far apart, capturing the flow of the story. The resulting visualizations reveal characteristic narrative patterns for each author, a kind of 'calligraphy' of books.",
+      "w" : "It offers a new, narrative-level way to identify and visualize authorial style."
+   },
    "PELIpwtuRlgC" : {
       "arxiv" : "https://arxiv.org/abs/1303.0344",
       "s" : "To separate authors who share the same name in collaboration networks, we used an unsupervised method in which particles compete to dominate regions of the network, revealing groups that correspond to different people.",
       "w" : "It improves the reliability of collaboration data without requiring labeled examples."
+   },
+   "PoWvk5oyLR8C" : {
+      "s" : "Networks that link neighboring words capture the structure of a text but may miss meaning. This PhD thesis adds 'virtual' links between words with similar embeddings, which significantly improved text classification. The best results came from keeping stop-words and using a simple global threshold to create the links.",
+      "w" : "It brings structure and meaning together in a single representation, including for short texts, which are usually hard to model as networks."
    },
    "RGFaLdJalmkC" : {
       "arxiv" : "https://arxiv.org/abs/1502.01245",
@@ -152,6 +194,10 @@ window.SUMMARIES = {
       "s" : "We mapped the scientific literature on wound-healing dressings by combining citation networks with large language models. The field has grown quickly, led by China and the USA, and the most studied materials include gauze, hydrocolloids, chitosan-based hydrogels, foams and alginates, with a strong focus on antibacterial properties and burn treatment. We also compared expert-guided searches with fully automated analysis.",
       "w" : "It shows how AI tools can give researchers a fast, reliable overview of a large and scattered field."
    },
+   "TIZ-Mc8IlK0C" : {
+      "s" : "This Master's dissertation builds networks of Brazilian federal deputies who vote alike, from 1991 to 2019. The groups found tend to reflect party coalitions and are few compared with the number of parties, and recent networks look less cohesive than earlier ones. The networks also indicate that President Rousseff had lost the support of the Chamber months before leaving office.",
+      "w" : "It shows how voting records can be used to follow coalitions and political crises quantitatively."
+   },
    "TQgYirikUcIC" : {
       "s" : "Labyrinths have fascinated people for centuries. We modeled 77 famous labyrinths as networks and measured how hard it is to find the way out by simulating random walkers until they reach an exit. This difficulty correlates strongly with network measures such as betweenness, and the traditional classification by country or style turned out not to reflect it: most labyrinths were built for aesthetics rather than as real challenges, and they group into four types by density and shape.",
       "w" : "It offers an objective way to quantify how complex a labyrinth is, and a playful demonstration of what network science can measure."
@@ -165,6 +211,10 @@ window.SUMMARIES = {
       "arxiv" : "https://arxiv.org/abs/1804.02502",
       "s" : "Principal component analysis (PCA) is one of the most widely used techniques for exploring data. This tutorial explains, in an accessible and integrated way, its principles, data standardization, visualization of results and outlier detection, illustrates it on real datasets and discusses related dimensionality-reduction methods.",
       "w" : "It helps researchers from any field use and interpret PCA correctly, and has become a widely cited reference."
+   },
+   "UeHWp8X0CEIC" : {
+      "s" : "We showed that texts with positive and negative opinions can be told apart when they are represented as complex networks, even without attempts to optimize the pattern recognition step.",
+      "w" : "It suggests that network structure can complement word-based methods for sentiment analysis."
    },
    "UxriW0iASnsC" : {
       "arxiv" : "https://arxiv.org/abs/1803.08476",
@@ -242,6 +292,11 @@ window.SUMMARIES = {
       "s" : "Can a computer tell poetry from prose just by how it sounds? We represented rhymes and sounds as time sequences, extracted rhythmic features and classified texts with about 78% accuracy. Network visualizations showed that poetry varies much more in rhythm than prose.",
       "w" : "It shows that rhythm alone carries a strong, measurable signature of literary style."
    },
+   "a9-T7VOCCH8C" : {
+      "arxiv" : "https://arxiv.org/abs/2612.23885",
+      "s" : "When does a scientist stop mainly executing other people's ideas and start leading their own? We traced this transition across 569,468 careers by estimating the role of each author in each publication. More than 20% of scientists never become independent, fewer than 10% do so within ten years of their first paper, and over 40% take longer than twenty years. We found no significant difference between men and women, and the moment of sustained independence can be predicted from early activity.",
+      "w" : "It gives a large-scale picture of how scientific leadership emerges, which can inform how early-career researchers are supported and evaluated."
+   },
    "abG-DnoFyZgC" : {
       "arxiv" : "https://arxiv.org/abs/1708.01769",
       "s" : "We proposed an automatic summarization method for multiple documents that represents sentences as a network and selects the most central ones. The novelty was to use dynamical measurements, such as how easily a random walker reaches each sentence, which produced excellent results.",
@@ -290,6 +345,10 @@ window.SUMMARIES = {
       "s" : "Text analysis usually relies either on word frequencies or on the structure of word networks. We introduced a similarity measure that combines both, accounting for the role each word plays in the network. It identified authors with 90% to 98.75% accuracy, outperforming traditional approaches.",
       "w" : "It shows that where words sit in a text's structure is as informative as how often they appear."
    },
+   "fEOibwPWpKIC" : {
+      "s" : "In what order should the topics of a course be presented? We represented the content as a network of related topics and simulated walks through it to generate possible sequences. The aim is to find walking rules that meet teaching goals, such as repeating topics to reinforce learning.",
+      "w" : "It offers a quantitative way to help teachers plan courses and lectures."
+   },
    "fQNAKQ3IYiAC" : {
       "arxiv" : "https://arxiv.org/abs/2001.04244",
       "s" : "The journal impact factor treats all papers in a journal alike. Analyzing more than 450,000 physics papers, we found that the visibility of subfields within the same journal varies a lot, sometimes more than the difference between journals themselves.",
@@ -298,6 +357,10 @@ window.SUMMARIES = {
    "foquWX3nUaYC" : {
       "s" : "We analyzed voting patterns in both houses of the Brazilian Congress, the Senate and the Chamber of Deputies, by turning votes into networks of legislators who vote alike. We also proposed an automatic way to extract the network's backbone and reveal political groups without subjective choices. The two houses behaved differently during major political events of the 2010s.",
       "w" : "It provides objective, data-driven tools to follow political alignments and coalitions over time."
+   },
+   "gsN89kCJA0AC" : {
+      "s" : "The meaning of a word depends on its context. This PhD thesis treats context as something to be modeled explicitly, using complex networks and word embeddings to choose the right sense of ambiguous words, to discover word senses without supervision, and to classify texts by genre and publication date.",
+      "w" : "It shows that modeling context explicitly can benefit different language processing tasks."
    },
    "hkOj_22Ku90C" : {
       "arxiv" : "https://arxiv.org/abs/2005.04512",
@@ -332,6 +395,14 @@ window.SUMMARIES = {
       "arxiv" : "https://arxiv.org/abs/1311.0202",
       "s" : "No classifier is best for every problem, and non-specialists often rely on default settings. We compared nine popular classifiers in the Weka software on many artificial datasets with controllable properties, using both default and optimized parameters.",
       "w" : "It guides practitioners in choosing classifiers and parameters, and has become a widely cited reference."
+   },
+   "kh2fBNsKQNwC" : {
+      "s" : "Instead of linking neighboring words, this Master's dissertation links similar sequences of paragraphs, so that the network follows the narrative of a book. It adds syntactic information and proposes a new measurement, the recurrence signature. The approach was tested on separating real from meaningless texts and on telling literary genres apart.",
+      "w" : "It provides a way to study how stories unfold, a level of organization that word-level networks do not capture directly."
+   },
+   "kuK5TVdYjLIC" : {
+      "s" : "Acquiring knowledge can be modeled as an agent exploring a network of concepts, leaving a sequence of visited nodes. This PhD thesis compares how different networks and exploration strategies perform, and shows that machine learning can identify which type of network and strategy generated a given sequence, with high accuracy even for small sequences.",
+      "w" : "It helps recover hidden structures when only a sequence of observations is available."
    },
    "kz9GbA2Ns4gC" : {
       "arxiv" : "https://arxiv.org/abs/2407.19942",
@@ -370,6 +441,10 @@ window.SUMMARIES = {
       "s" : "Short texts give sparse word networks, so researchers sometimes add extra links between words with similar meanings, using word embeddings. We tested systematically how these added links change network measurements, and found that the effect depends on the measure: some become more informative, others less, and keeping or removing stopwords also matters.",
       "w" : "It provides practical guidelines for choosing which network measures to use when analyzing texts of different lengths."
    },
+   "q3oQSFYPqjQC" : {
+      "s" : "This Master's dissertation creates summaries by representing sentences as nodes of a network and selecting the most relevant ones, for single documents and for sets of documents, in Portuguese and English. Simpler networks, based on shared nouns or word frequency, performed better than those based on word embeddings.",
+      "w" : "It shows that simple and transparent network models can be effective for automatic summarization."
+   },
    "qjMakFHDy7sC" : {
       "arxiv" : "https://arxiv.org/abs/1302.4099",
       "s" : "We represented books published between 1590 and 1922 as word networks and grouped them by their network properties. The six groups found correspond to periods of major literary movements, and over time texts became syntactically more complex.",
@@ -379,6 +454,10 @@ window.SUMMARIES = {
       "arxiv" : "https://arxiv.org/abs/1608.01965",
       "s" : "We identified authors by tracking how word networks change as a text unfolds. Splitting books into chunks, we built time series of network measurements and used their statistical properties as features, achieving high accuracy on 80 texts by 8 authors.",
       "w" : "It shows that the dynamics of a text's structure carry a strong authorial signature, without requiring human expertise."
+   },
+   "t7zJ5fGR-2UC" : {
+      "s" : "Journals are often compared by a single impact factor, but do all their subfields have the same visibility? Analyzing over 450,000 Physics papers, this Master's dissertation found large differences: in particular years, the variability between subfields of a journal reached 75% of their average impact factor. Differences within a journal can even exceed those between journals.",
+      "w" : "It warns that a journal-level indicator can hide important differences between research areas."
    },
    "tOudhMTPpwUC" : {
       "arxiv" : "https://arxiv.org/abs/1705.10415",
@@ -392,7 +471,7 @@ window.SUMMARIES = {
    },
    "tkaPQYYpVKoC" : {
       "arxiv" : "https://arxiv.org/abs/1911.11926",
-      "s" : "Researchers' citations often arrive in bursts. Studying how authors accumulate citations over decades, we found that the citations an author received in the last 12â24 months are a good predictor of future citations. A simple model based only on this recency reproduces the observed citation and burst patterns.",
+      "s" : "Researchers' citations often arrive in bursts. Studying how authors accumulate citations over decades, we found that the citations an author received in the last 12–24 months are a good predictor of future citations. A simple model based only on this recency reproduces the observed citation and burst patterns.",
       "w" : "It explains why scientific recognition tends to come in waves and helps model careers more realistically."
    },
    "u-x6o8ySG0sC" : {
@@ -400,10 +479,18 @@ window.SUMMARIES = {
       "s" : "Using 40 books by 8 authors, we measured how word-network properties and word burstiness depend on writing style. Word burstiness and the average distance between words in the network were the most author-dependent features, and combining them identified authors with about 65% accuracy.",
       "w" : "It identifies which statistical properties of texts best reflect an author's style."
    },
+   "u5HHmVD_uO8C" : {
+      "s" : "Can the quality of a machine translation be judged from the structure of the text? We represented source and translated texts as networks and fed their measurements to machine learning methods, which could tell translations of different quality apart. Looking beyond the immediate neighbors of each word also improved the matching between source and translated texts, for English–Portuguese and Spanish–Portuguese pairs.",
+      "w" : "It is a proof of principle that network structure can support the automatic evaluation of translation systems."
+   },
    "ufrVoPGSRksC" : {
       "arxiv" : "https://arxiv.org/abs/1302.4092",
       "s" : "We tracked scientific collaboration networks from arXiv over time. The average size of groups of closely collaborating researchers grows exponentially while the number of authors grows as a power law, and larger groups tend to be less stable.",
       "w" : "It shows how scientific collaboration is evolving and reorganizing over time."
+   },
+   "vDijr-p_gm4C" : {
+      "s" : "This PhD thesis uses networks to study language and knowledge at several scales, from the writing style found in neighboring words to the unfolding of a whole story. It also examines the links between applied and theoretical physics, and simulates how researchers acquire knowledge and how networks can be transmitted efficiently.",
+      "w" : "It shows that the same network tools can describe both texts and the dynamics of knowledge. The thesis received the CAPES Thesis Award in Computer Science."
    },
    "wbdj-CoPYUoC" : {
       "arxiv" : "https://arxiv.org/abs/1606.05400",
