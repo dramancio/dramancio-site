@@ -197,13 +197,15 @@
   });
 
   // Expandable details: plain-language summary (data/summaries.js) and links to the paper.
-  var SUMMARIES = window.SUMMARIES || {};
+  // Papers without one use the AI text made from the abstract (data/summaries-auto.js), marked as such.
+  var SUMMARIES = window.SUMMARIES || {}, AUTO = window.SUMMARIES_AUTO || {};
   var ARXIV_ICON = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M5 4l14 16M19 4l-5.6 6.4M10.6 13.6 5 20" fill="none" stroke="#b31b1b" stroke-width="2.6" stroke-linecap="round"/></svg>';
 
   function detail(p) {
-    var s = SUMMARIES[citationId(p.url)] || {};
+    var id = citationId(p.url), s = SUMMARIES[id] || {};
+    if (!s.s && AUTO[id] && AUTO[id].s) s = AUTO[id];
     var body = s.s
-      ? '<p class="pub-summary">' + esc(s.s) + "</p>" + (s.w ? '<p class="pub-why"><strong>Why it matters.</strong> ' + esc(s.w) + "</p>" : "")
+      ? '<p class="pub-summary">' + esc(s.s) + "</p>" + (s.w ? '<p class="pub-why"><strong>Why it matters.</strong> ' + esc(s.w) + "</p>" : "") + (s.ai ? '<p class="pub-ai">AI-generated summary</p>' : "")
       : "";
     var links = p.paper_url
       ? '<a class="btn soft" href="' + esc(p.paper_url) + '" target="_blank" rel="noopener">Read the paper</a>'

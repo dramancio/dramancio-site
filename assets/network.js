@@ -135,6 +135,10 @@
   }
   try { grow(); } catch (e) { if (window.console) console.warn("Network kept as published:", e); }
   var dots = [].slice.call(svg.querySelectorAll("circle")), lines = [].slice.call(svg.querySelectorAll("path")), cur = -1;
+  /* Solid disc in the background colour under each dot: lines do not show through dots that are dimmed. */
+  var back = document.createElementNS("http://www.w3.org/2000/svg", "g"); back.setAttribute("class", "back");
+  dots.forEach(function (d) { var c = document.createElementNS("http://www.w3.org/2000/svg", "circle"); ["cx", "cy", "r"].forEach(function (k) { c.setAttribute(k, d.getAttribute(k)); }); back.appendChild(c); });
+  dots[0].parentNode.parentNode.insertBefore(back, dots[0].parentNode);
   var P = dots.map(function (d) { return [+d.getAttribute("cx"), +d.getAttribute("cy"), +d.getAttribute("r")]; });
   var L = lines.map(function (l) { return l.dataset.l.split(" ").map(Number); });
   var tip = document.createElement("div"); tip.className = "net-tip"; tip.hidden = true; document.body.appendChild(tip);
