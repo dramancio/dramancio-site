@@ -19,7 +19,7 @@
     P.forEach(function (p, n) { if (near[n]) pts.push([sx(p[0]), sy(p[1]), p[2] * k + 4, 50]); });
     L.forEach(function (l, n) { if (l[0] === i || l[1] === i) S[n].forEach(function (p) { pts.push([sx(p[0]), sy(p[1]), 3, 1]); }); });
     pts = pts.filter(function (p) { return p[1] > box.top - 9 && p[1] < box.bottom + 9; });
-    [].forEach.call(document.querySelectorAll(".mast h1,.mast p,#nav a"), function (e) { var r = e.getBoundingClientRect(); if (r.width) rects.push(r); });
+    [].forEach.call(document.querySelectorAll(".mast h1,.mast p,#nav a,.net-cites"), function (e) { var r = e.getBoundingClientRect(); if (r.width) rects.push(r); });
     for (var y = Math.max(4, box.top + 4); y + h <= nav.bottom - 1; y += 6) for (var x = box.left + 8; x + w <= document.documentElement.clientWidth - 8; x += 6) {
       var d = Math.hypot(Math.max(x - cx, 0, cx - x - w), Math.max(y - cy, 0, cy - y - h));
       if (d >= own) spots.push([d, x, y]);
@@ -35,16 +35,30 @@
     if (!best) best = [0, Math.max(8, cx - w / 2), cy + own];
     tip.style.left = best[1] + scrollX + "px"; tip.style.top = best[2] + scrollY + "px";
   }
+  /* Papers and citations with each person, counted from the Google Scholar data loaded by the page. */
+  var data = window.SCHOLAR || {}, pubs = (data.publications || []).map(function (p) { return [p.authors.split(",").map(function (a) { return a.trim(); }), +p.citations || 0]; });
+  var stats = dots.map(function (d) {
+    var a = d.dataset.a.split("|"), n = 0, c = 0;
+    if (d.dataset.me) return [0, data.metrics ? data.metrics.citations.all : 0];
+    pubs.forEach(function (p) { if (p[0].some(function (x) { return a.indexOf(x) >= 0; })) { n++; c += p[1]; } });
+    return [n, c];
+  });
+  var cites = document.createElement("div"); cites.className = "net-cites"; cites.hidden = true; document.querySelector(".top .w").appendChild(cites);
+  function count(i) {
+    var n = stats[i][0], c = stats[i][1], b = document.createElement("b");
+    cites.hidden = !pubs.length; b.textContent = c.toLocaleString("en-US"); cites.textContent = "";
+    cites.appendChild(b); cites.appendChild(document.createTextNode((c === 1 ? " citation" : " citations") + (dots[i].dataset.me ? " in total" : n === 1 ? " in the joint paper" : " in joint papers")));
+  }
   function show(i) {
     if (i === cur) return; cur = i;
-    svg.classList.toggle("on", i >= 0); tip.hidden = i < 0;
+    svg.classList.toggle("on", i >= 0); tip.hidden = i < 0; cites.hidden = true;
     if (i < 0) { dots.forEach(function (d) { d.classList.remove("me"); }); return; }
     var near = {}; near[i] = 1;
     L.forEach(function (l, k) { var on = l[0] === i || l[1] === i; lines[k].classList.toggle("hi", on); if (on) near[l[0]] = near[l[1]] = 1; });
     dots.forEach(function (d, k) { d.classList.toggle("hi", !!near[k]); d.classList.toggle("me", k === i); });
-    var n = +dots[i].dataset.p; tip.textContent = dots[i].dataset.n;
+    var n = stats[i][0] || +dots[i].dataset.p; tip.textContent = dots[i].dataset.n;
     if (n) { var s = document.createElement("span"); s.textContent = n + (n === 1 ? " paper together" : " papers together"); tip.appendChild(s); }
-    place(i, near);
+    count(i); place(i, near);
   }
   function find(e) {
     if (e.target.closest("h1,p")) return show(-1);
