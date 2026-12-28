@@ -88,6 +88,7 @@ window.SCHOLAR = {
   "publications": [
     {
       "authors": "MZ Rodriguez, CH Comin, D Casanova, OM Bruno, DR Amancio, ...",
+      "authors_full": "MZ Rodriguez, CH Comin, D Casanova, OM Bruno, DR Amancio, LF Costa, FA Rodrigues",
       "citations": 1004,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2509939591200642660",
       "paper_url": "https://doi.org/10.1371/journal.pone.0210236",
@@ -98,6 +99,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, ...",
+      "authors_full": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, LF Costa",
       "citations": 1000,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7240387186576415045,2689030618436194712,2125681537794154538",
       "paper_url": "https://doi.org/10.1145/3447755",
@@ -108,6 +110,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio, CH Comin, D Casanova, G Travieso, OM Bruno, ...",
+      "authors_full": "DR Amancio, CH Comin, D Casanova, G Travieso, OM Bruno, FA Rodrigues, LF Costa",
       "citations": 320,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5251232088675018309,9647129443986067881,7834447352100958408,10456774680092516225",
       "paper_url": "https://doi.org/10.1371/journal.pone.0094137",
@@ -238,6 +241,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio, L Antiqueira, TAS Pardo, L da F. COSTA, ON Oliveira Jr, ...",
+      "authors_full": "DR Amancio, L Antiqueira, TAS Pardo, L da F. COSTA, ON Oliveira Jr, MGV Nunes",
       "citations": 72,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15681546008290360917",
       "paper_url": "https://doi.org/10.1142/s0129183108012285",
@@ -328,6 +332,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio, MGV Nunes, ON Oliveira Jr, TAS Pardo, L Antiqueira, ...",
+      "authors_full": "DR Amancio, MGV Nunes, ON Oliveira Jr, TAS Pardo, L Antiqueira, LF Costa",
       "citations": 57,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15658359651924795589",
       "paper_url": "https://doi.org/10.1016/j.physa.2010.08.052",
@@ -338,6 +343,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "LB dos Santos, EA Corrêa Jr, ON Oliveira Jr, DR Amancio, LL Mansur, ...",
+      "authors_full": "LB dos Santos, EA Corrêa Jr, ON Oliveira Jr, DR Amancio, LL Mansur, SM Aluisio",
       "citations": 56,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1355051919057594048",
       "paper_url": "https://arxiv.org/abs/1704.08088",
@@ -388,6 +394,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "H Ferraz de Arruda, F Nascimento Silva, V Queiroz Marinho, ...",
+      "authors_full": "H Ferraz de Arruda, F Nascimento Silva, V Queiroz Marinho, DR Amancio, LF Costa",
       "citations": 51,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3142903707997534265,14906114549293636348",
       "paper_url": "https://doi.org/10.1093/comnet/cnx023",
@@ -508,6 +515,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "JCMC Silva, RP Gouveia, KMC Zielinski, MCF Oliveira, DR Amancio, ...",
+      "authors_full": "JCMC Silva, RP Gouveia, KMC Zielinski, MCF Oliveira, DR Amancio, OM Bruno, ON Oliveira Jr",
       "citations": 41,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16865880095456224329",
       "paper_url": "https://doi.org/10.1021/acsami.5c08837",
@@ -608,6 +616,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "TKD Peron, CH Comin, DR Amancio, L da F. Costa, FA Rodrigues, ...",
+      "authors_full": "TKD Peron, CH Comin, DR Amancio, L da F. Costa, FA Rodrigues, J Kurths",
       "citations": 22,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2809415819531989030",
       "paper_url": "https://doi.org/10.5194/npg-21-1127-2014",
@@ -648,6 +657,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "FN Silva, A Tandon, DR Amancio, A Flammini, F Menczer, S Milojević, ...",
+      "authors_full": "FN Silva, A Tandon, DR Amancio, A Flammini, F Menczer, S Milojević, S Fortunato",
       "citations": 17,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12006954240860519162,11577477511106057046",
       "paper_url": "https://doi.org/10.1162/qss_a_00070",
@@ -708,6 +718,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "J Klarak, ACM Brito, LF Moreira, FN Silva, DR Amancio, R Andok, ...",
+      "authors_full": "J Klarak, ACM Brito, LF Moreira, FN Silva, DR Amancio, R Andok, MCF Oliveira, M Bardosova, ON Oliveira Jr",
       "citations": 15,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13685477885108443390",
       "paper_url": "https://doi.org/10.1016/j.ijbiomac.2025.141565",
@@ -1118,6 +1129,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "VHBD Santi, LDV Figueiredo, DR Amancio, MCF Oliveira, ...",
+      "authors_full": "VHBD Santi, LDV Figueiredo, DR Amancio, MCF Oliveira, ON Oliveira Jr",
       "citations": 0,
       "cites_url": null,
       "paper_url": "https://doi.org/10.5281/zenodo.19337790",
@@ -1439,5 +1451,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-28T13:37:45Z"
+  "updated_at": "2026-12-28T23:47:25Z"
 };
