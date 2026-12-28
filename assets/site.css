@@ -171,3 +171,6 @@ html .net-tip{background:none;color:var(--link);font-size:15px;padding:2px 4px;t
 
 /* Bundled links: the author's own, and those between communities */
 .net-svg .mine{opacity:.36}.net-svg .mix{opacity:.3}.net-svg .mine,.net-svg .mix{transition:opacity .15s}.net-svg.on .mine,.net-svg.on .mix{opacity:1}
+
+/* Whole network visible, beside the name */
+@media(min-width:1001px){.net{left:max(calc(50% + 20px),700px);right:max(12px,calc(50% - 708px))}.net-svg{-webkit-mask-image:none;mask-image:none}.mast{padding-top:44px;padding-bottom:30px}}
