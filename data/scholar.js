@@ -26,11 +26,11 @@ window.SCHOLAR = {
       "year": 2017
     },
     {
-      "count": 314,
+      "count": 309,
       "year": 2018
     },
     {
-      "count": 330,
+      "count": 335,
       "year": 2019
     },
     {
@@ -58,7 +58,7 @@ window.SCHOLAR = {
       "year": 2025
     },
     {
-      "count": 808,
+      "count": 811,
       "year": 2026
     }
   ],
@@ -71,16 +71,16 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5708,
-      "recent": 3891
+      "all": 5713,
+      "recent": 3894
     },
     "h_index": {
       "all": 42,
       "recent": 26
     },
     "i10_index": {
-      "all": 69,
-      "recent": 64
+      "all": 70,
+      "recent": 65
     },
     "since_year": 2021
   },
@@ -98,7 +98,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, ...",
-      "citations": 998,
+      "citations": 1000,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7240387186576415045,2689030618436194712,2125681537794154538",
       "paper_url": "https://doi.org/10.1145/3447755",
       "title": "Principal component analysis: A natural approach to data exploration",
@@ -198,7 +198,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio",
-      "citations": 90,
+      "citations": 91,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6742749796759030132,8815486213104815827",
       "paper_url": "https://doi.org/10.1007/s11192-015-1637-z",
       "title": "Comparing the topological properties of real and artificially generated scientific manuscripts",
@@ -208,7 +208,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "CH Comin, T Peron, FN Silva, DR Amancio, FA Rodrigues, LF Costa",
-      "citations": 84,
+      "citations": 83,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3900009399712267932",
       "paper_url": "https://doi.org/10.1016/j.physrep.2020.03.002",
       "title": "Complex systems: Features, similarity and connectivity",
@@ -518,7 +518,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio, ON Oliveira Jr, LF Costa",
-      "citations": 36,
+      "citations": 37,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9274441440122993825",
       "paper_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.742.5141",
       "title": "Using complex networks to quantify consistency in the use of words",
@@ -757,6 +757,16 @@ window.SCHOLAR = {
       "year": 2025
     },
     {
+      "authors": "ACM Brito, MCF Oliveira, ON Oliveira Jr, FN Silva, DR Amancio",
+      "citations": 10,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17962432073680775970",
+      "paper_url": "https://doi.org/10.1021/acs.chemmater.3c02962",
+      "title": "History of Chemistry of Materials According to Topic Evolution Based on Network Analysis and Natural Language Processing",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:L7CI7m0gUJcC",
+      "venue": "Chemistry of Materials 36 (1), 1-7",
+      "year": 2024
+    },
+    {
       "authors": "HF de Arruda, VQ Marinho, TS Lima, DR Amancio, LF Costa",
       "citations": 10,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14288438850096491385,14696319889367009154",
@@ -784,16 +794,6 @@ window.SCHOLAR = {
       "title": "Comparing random walks in graph embedding and link prediction",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:WZBGuue-350C",
       "venue": "PloS one 19 (11), e0312863",
-      "year": 2024
-    },
-    {
-      "authors": "ACM Brito, MCF Oliveira, ON Oliveira Jr, FN Silva, DR Amancio",
-      "citations": 9,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17962432073680775970",
-      "paper_url": "https://doi.org/10.1021/acs.chemmater.3c02962",
-      "title": "History of Chemistry of Materials According to Topic Evolution Based on Network Analysis and Natural Language Processing",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:L7CI7m0gUJcC",
-      "venue": "Chemistry of Materials 36 (1), 1-7",
       "year": 2024
     },
     {
@@ -837,6 +837,16 @@ window.SCHOLAR = {
       "year": 2013
     },
     {
+      "authors": "GD da Silva, FN Silva, HF de Arruda, BC e Souza, LF Costa, DR Amancio",
+      "citations": 8,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8348000222936195073,8465547049594018456",
+      "paper_url": "https://doi.org/10.1371/journal.pone.0302070",
+      "title": "Using full-text content to characterize and identify best seller books: A study of early 20th-century literature",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:lmc2jWPfTJgC",
+      "venue": "PloS one 19 (4), e0302070",
+      "year": 2024
+    },
+    {
       "authors": "L Guerreiro, FN Silva, DR Amancio",
       "citations": 8,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9502423847409772433,8935897693585651953,10477026716084150016",
@@ -865,16 +875,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:N5tVd3kTz84C",
       "venue": "Emerging Markets Finance and Trade 58 (4), 965-996",
       "year": 2022
-    },
-    {
-      "authors": "GD da Silva, FN Silva, HF de Arruda, BC e Souza, LF Costa, DR Amancio",
-      "citations": 7,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8348000222936195073,8465547049594018456",
-      "paper_url": "https://doi.org/10.1371/journal.pone.0302070",
-      "title": "Using full-text content to characterize and identify best seller books: A study of early 20th-century literature",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:lmc2jWPfTJgC",
-      "venue": "PloS one 19 (4), e0302070",
-      "year": 2024
     },
     {
       "authors": "L Guerreiro, FN Silva, DR Amancio",
@@ -1439,5 +1439,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-27T11:21:48Z"
+  "updated_at": "2026-12-28T13:37:45Z"
 };
