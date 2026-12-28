@@ -153,3 +153,12 @@ h1,h2,.new h2,.top .brand{font-family:var(--ui);font-weight:600;letter-spacing:-
 /* Main links under the affiliation */
 .quick{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:12px;font:500 14.5px/1.6 var(--ui)}.quick a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 @media(max-width:760px){.quick a{padding:6px 0}}
+/* Network colours of the day (see the script in the page head) */
+html[data-net="1"]{--g0:#e0b13c;--g1:#dd7f3f;--g2:#d9577f;--g3:#9a6fc4;--g4:#4bb3c6;--g5:#7fa66a;--g6:#8d949c;--gl:#8b9097;--gm:#f1f1ee} /* Original */
+html[data-net="2"]{--g0:#d2d5d9;--g1:#8e949b;--g2:#b4b9bf;--g3:#777d85;--g4:#e2e4e6;--g5:#9da3aa;--g6:#6e747b;--gl:#858a91;--gm:#ffffff} /* Greys */
+html[data-net="3"]{--g0:#7fb2e5;--g1:#5b8fd6;--g2:#9a8be0;--g3:#6f74c9;--g4:#56b9c4;--g5:#5fae9a;--g6:#8792a0;--gl:#7f8a98;--gm:#f1f1ee} /* Cool */
+html[data-net="4"]{--g0:#e8bd8a;--g1:#c98552;--g2:#dba06c;--g3:#ab7350;--g4:#f0d3b0;--g5:#a08468;--g6:#8c857d;--gl:#8d857d;--gm:#fff8ee} /* Copper */
+html[data-net="5"]{--g0:#c2a566;--g1:#b98563;--g2:#b87288;--g3:#8f7bab;--g4:#6fa3ad;--g5:#859b79;--g6:#878c93;--gl:#80858c;--gm:#f1f1ee} /* Soft */
+html[data-net="6"]{--g0:#a9cbee;--g1:#6c9fd4;--g2:#86b4e2;--g3:#5784b5;--g4:#c6dcf3;--g5:#6f8fae;--g6:#7a8794;--gl:#768594;--gm:#ffffff} /* Blue */
+html[data-net="7"]{--g0:#8f959c;--g1:#8f959c;--g2:#8f959c;--g3:#8f959c;--g4:#8f959c;--g5:#8f959c;--g6:#8f959c;--gl:#858a91;--gm:#e0b13c} /* Grey with accent */
+[data-net] path.g0{stroke:var(--g0)}[data-net] circle.g0{fill:var(--g0)}[data-net] path.g1{stroke:var(--g1)}[data-net] circle.g1{fill:var(--g1)}[data-net] path.g2{stroke:var(--g2)}[data-net] circle.g2{fill:var(--g2)}[data-net] path.g3{stroke:var(--g3)}[data-net] circle.g3{fill:var(--g3)}[data-net] path.g4{stroke:var(--g4)}[data-net] circle.g4{fill:var(--g4)}[data-net] path.g5{stroke:var(--g5)}[data-net] circle.g5{fill:var(--g5)}[data-net] path.g6{stroke:var(--g6)}[data-net] circle.g6{fill:var(--g6)}[data-net] path.gl{stroke:var(--gl)}[data-net] circle.gm{fill:var(--gm)}
