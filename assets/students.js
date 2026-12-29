@@ -15,7 +15,7 @@
     var line = [past ? esc(p.year) : (+p.year > new Date().getFullYear() ? "Starting in " : "Since ") + esc(p.year)];
     if (p.grant) line.push(link(p.grant, "FAPESP fellowship"));
     if (m) line.push(link(m.link, "Master’s " + esc(m.year)));
-    if (p.note) line.push(esc(p.note));
+    if (p.note) line.push(esc(p.note).replace("CAPES Thesis Award", '<a class="st-aw" href="https://www.in.gov.br/en/web/dou/-/edital-resultado-do-premio-capes-de-tese-edicao-2020-280587178" target="_blank" rel="noopener">★ CAPES Thesis Award</a>'));
     return "<li>" + pic + "<div><h4>" + esc(p.name) + "</h4>" + (p.topic ? "<p>" + (past ? link(p.link, esc(p.topic)) : esc(p.topic)) + "</p>" : "") + '<p class="cv-n">' + line.join(" · ") + "</p></div></li>";
   }
   /* Who did the Master’s and the PhD here is also listed among the past Master’s students. */
