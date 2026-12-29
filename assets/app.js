@@ -253,6 +253,7 @@
     list.innerHTML = visible.length ? visible.map(function (p) {
       var authors = esc(p.authors).replace(SELF, "<b>$1</b>");
       var meta = [authors, p.venue ? "<em>" + esc(p.venue) + "</em>" : "", p.year || ""].filter(Boolean).join(" · ");
+      meta = meta.replace(/ · (\d{4})$/, "\u00a0·\u00a0$1"); // the year never sits alone on a line
       var perYear = p.rate >= 10 ? Math.round(p.rate) : p.rate.toFixed(1);
       var hint = ' title="' + perYear + (perYear == 1 ? " citation" : " citations") + ' per year since publication' + (p.top ? ", top 10% of these papers for its age" : "") + '"';
       var cites = p.citations

@@ -59,7 +59,7 @@
     function put(i, target) {
       var best = null, low = Infinity;
       [12, 7].some(function (gap) {
-        for (var y = 0; y <= 458; y += 6) for (var x = 402; x <= 1334; x += 6) {
+        for (var y = 0; y <= 550; y += 6) for (var x = 402; x <= 1334; x += 6) {
           var free = Infinity, near = null;
           for (var k = 0; k < N.length; k++) { var o = N[k]; if (o.x === undefined || k === i) continue; var d = Math.hypot(o.x - x, o.y - y) - o.r - N[i].r - (k === me ? 25 : 0); if (d < free) { free = d; near = o; } }
           if (free < gap) continue;
