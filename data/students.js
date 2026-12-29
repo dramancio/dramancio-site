@@ -4,6 +4,20 @@ window.STUDENTS = {
   {
    "status": "current",
    "level": "PhD",
+   "name": "Davi Alves Bezerra",
+   "year": "2027",
+   "photo": "davi",
+   "id": "5153131796013571",
+   "masters": {
+    "year": "2026",
+    "link": "",
+    "seq": 224,
+    "topic": "Analysis of citations using complex networks and natural language processing"
+   }
+  },
+  {
+   "status": "current",
+   "level": "PhD",
    "name": "Avelar Rodrigues de Sousa",
    "year": "2026",
    "topic": "Explainable prediction of emerging scientific connections and estimation of bibliometric disruption",
@@ -34,7 +48,8 @@ window.STUDENTS = {
    "masters": {
     "year": "2021",
     "link": "https://doi.org/10.11606/d.55.2021.tde-30062021-140454",
-    "seq": 113
+    "seq": 113,
+    "topic": "Impact analysis of research articles in subfields of scientific journals"
    },
    "seq": 178,
    "id": "9578853908304607",
@@ -114,7 +129,8 @@ window.STUDENTS = {
    "masters": {
     "year": "2020",
     "link": "https://doi.org/10.11606/d.55.2020.tde-29102020-120145",
-    "seq": 122
+    "seq": 122,
+    "topic": "Using complex networks to analyze the Brazilian Chamber of Deputies"
    },
    "seq": 156,
    "id": "5275995599771967",
@@ -155,7 +171,8 @@ window.STUDENTS = {
    "masters": {
     "year": "2018",
     "link": "https://doi.org/10.11606/d.55.2018.tde-24102018-155954",
-    "seq": 65
+    "seq": 65,
+    "topic": "Extractive document summarization using complex networks"
    },
    "seq": 123,
    "id": "0572967646751470",
@@ -185,17 +202,6 @@ window.STUDENTS = {
    "seq": 77,
    "id": "",
    "lattes": "Multi-scale analysis of languages and knowledge through complex networks"
-  },
-  {
-   "status": "past",
-   "level": "Master’s",
-   "name": "Davi Alves Bezerra",
-   "year": "2026",
-   "topic": "Analysis of citations using complex networks and natural language processing",
-   "photo": "davi",
-   "seq": 224,
-   "id": "5153131796013571",
-   "lattes": "Analysis of citations using complex networks and natural  language processing"
   },
   {
    "status": "past",

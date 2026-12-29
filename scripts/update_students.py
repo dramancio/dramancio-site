@@ -172,8 +172,10 @@ def update(people, records, today):
         if r.get("tpoOrientacao") == "CO_ORIENTADOR":
             p["note"] = "Co-supervised"
         old = next((x for x in people if same(x, r)), None)
-        if old and old["level"] == "Master’s" and lev == "PhD" and old["status"] == "past":  # stayed for the PhD: one entry
-            p.update(name=old["name"], masters={"year": old["year"], "link": old.get("link", ""), "seq": old.get("seq")})
+        if old and old["level"] == "Master’s" and lev == "PhD" and old["status"] == "past":  # stayed for the PhD: the page shows the Master's from this field
+            p.update(name=old["name"], masters={"year": old["year"], "link": old.get("link", ""), "seq": old.get("seq"), "topic": old.get("topic", "")})
+            if old.get("note"):
+                p["masters"]["note"] = old["note"]
             if old.get("photo"):
                 p["photo"] = old["photo"]
             people.remove(old)
@@ -183,8 +185,9 @@ def update(people, records, today):
     for p in people:
         m = p.get("masters")
         if m and not m.get("link"):
-            m["link"] = thesis(p["name"], "Master’s")[0]
+            m["link"], title = thesis(p["name"], "Master’s")
             if m["link"]:
+                m["topic"] = (translate(title) if title else "") or m.get("topic", "")
                 log.append(f"Master's dissertation found: {p['name']}")
         if p["status"] == "past" and not p.get("link") and p["level"] in ("PhD", "Master’s"):
             link, title = thesis(p["name"], p["level"])
