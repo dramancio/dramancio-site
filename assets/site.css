@@ -242,3 +242,4 @@ html .net-tip{background:none;color:var(--link);font-size:15px;padding:2px 4px;t
 
 /* Short description of each journal */
 .eds li p{margin:6px 0 0;font:400 14px/1.55 var(--ui);color:var(--mut);max-width:46ch}
+.eds .eds-s div+div{margin-top:8px}.eds .eds-s a{font-size:16px;color:var(--mut)}.eds .eds-s a:hover{color:var(--link)}.eds .eds-s span{display:inline;font-size:13px;margin:0 0 0 10px}
