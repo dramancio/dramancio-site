@@ -222,3 +222,5 @@ html .net-tip{background:none;color:var(--link);font-size:15px;padding:2px 4px;t
 
 /* Header: NILC and a taller network */
 @media(min-width:1001px){.mast{padding-top:70px;padding-bottom:56px}}
+/* Network at 90% */
+@media(min-width:1001px){.mast{padding-top:53px;padding-bottom:39px}}
