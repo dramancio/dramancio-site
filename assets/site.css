@@ -239,3 +239,6 @@ html .net-tip{background:none;color:var(--link);font-size:15px;padding:2px 4px;t
 
 /* "Why it matters" label, in Publications and Research grants */
 .pub-why strong{color:var(--hi)}
+
+/* Short description of each journal */
+.eds li p{margin:6px 0 0;font:400 14px/1.55 var(--ui);color:var(--mut);max-width:46ch}
