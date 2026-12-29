@@ -1,0 +1,41 @@
+name: Update students (monthly)
+
+on:
+  schedule:
+    - cron: "17 9 1 * *" # day 1 of every month, 09:17 UTC = 06:17 in Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests==2.32.3 anthropic==2.25.0
+
+      - name: Compare with the Lattes CV
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/update_students.py
+
+      - name: Commit changes
+        run: |
+          git add data/students.js
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update students"
+          git pull --rebase
+          git push
