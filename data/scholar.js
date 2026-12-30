@@ -1451,5 +1451,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-30T12:09:28Z"
+  "updated_at": "2026-12-30T22:33:53Z"
 };
