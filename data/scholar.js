@@ -58,7 +58,7 @@ window.SCHOLAR = {
       "year": 2025
     },
     {
-      "count": 811,
+      "count": 813,
       "year": 2026
     }
   ],
@@ -71,8 +71,8 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5713,
-      "recent": 3894
+      "all": 5715,
+      "recent": 3896
     },
     "h_index": {
       "all": 42,
@@ -353,6 +353,16 @@ window.SCHOLAR = {
       "year": 2017
     },
     {
+      "authors": "TC Silva, PVB Wilhelm, DR Amancio",
+      "citations": 55,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15986383655788540964",
+      "paper_url": "https://doi.org/10.1016/j.physa.2024.129977",
+      "title": "Machine learning and economic forecasting: The role of international trade networks",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:MLfJN-KU85MC",
+      "venue": "Physica A: Statistical Mechanics and its Applications 649, 129977",
+      "year": 2024
+    },
+    {
       "authors": "C Akimushkin, DR Amancio, ON Oliveira Jr",
       "citations": 55,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=360301669281111994",
@@ -371,16 +381,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:ufrVoPGSRksC",
       "venue": "Journal of Informetrics 7 (2), 371-378",
       "year": 2013
-    },
-    {
-      "authors": "TC Silva, PVB Wilhelm, DR Amancio",
-      "citations": 54,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15986383655788540964",
-      "paper_url": "https://doi.org/10.1016/j.physa.2024.129977",
-      "title": "Machine learning and economic forecasting: The role of international trade networks",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:MLfJN-KU85MC",
-      "venue": "Physica A: Statistical Mechanics and its Applications 649, 129977",
-      "year": 2024
     },
     {
       "authors": "DR Amancio, SM Aluisio, ON Oliveira Jr, LF Costa",
@@ -504,6 +504,17 @@ window.SCHOLAR = {
       "year": 2015
     },
     {
+      "authors": "JCMC Silva, RP Gouveia, KMC Zielinski, MCF Oliveira, DR Amancio, ...",
+      "authors_full": "JCMC Silva, RP Gouveia, KMC Zielinski, MCF Oliveira, DR Amancio, OM Bruno, ON Oliveira Jr",
+      "citations": 42,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16865880095456224329",
+      "paper_url": "https://doi.org/10.1021/acsami.5c08837",
+      "title": "AI-assisted tools for scientific review writing: Opportunities and cautions",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:XoXfffV-tXoC",
+      "venue": "ACS Applied Materials & Interfaces 17 (34), 47795",
+      "year": 2025
+    },
+    {
       "authors": "EA Correa Jr, DR Amancio",
       "citations": 42,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4156525389764174247",
@@ -512,17 +523,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:UxriW0iASnsC",
       "venue": "Physica A: Statistical Mechanics and its Applications 523, 180-190",
       "year": 2019
-    },
-    {
-      "authors": "JCMC Silva, RP Gouveia, KMC Zielinski, MCF Oliveira, DR Amancio, ...",
-      "authors_full": "JCMC Silva, RP Gouveia, KMC Zielinski, MCF Oliveira, DR Amancio, OM Bruno, ON Oliveira Jr",
-      "citations": 41,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16865880095456224329",
-      "paper_url": "https://doi.org/10.1021/acsami.5c08837",
-      "title": "AI-assisted tools for scientific review writing: Opportunities and cautions",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:XoXfffV-tXoC",
-      "venue": "ACS Applied Materials & Interfaces 17 (34), 47795",
-      "year": 2025
     },
     {
       "authors": "DR Amancio, ON Oliveira Jr, LF Costa",
@@ -1451,5 +1451,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-29T12:59:24Z"
+  "updated_at": "2026-12-30T12:09:28Z"
 };
