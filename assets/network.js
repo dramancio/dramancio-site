@@ -1,6 +1,6 @@
 /* Shows the name of the nearest person and highlights that person's links. */
 (function () {
-  var svg = document.querySelector(".net-svg"), wrap = svg.closest(".mast-wrap");
+  var svg = document.querySelector(".net-svg"), wrap = svg.closest(".collab");
   /* FULL: authors that Google Scholar hides behind "..." in long lists; newer papers bring them in authors_full. */
   var FULL = {"Clustering algorithms: A comparative approach": ["LF Costa", "FA Rodrigues"], "Principal component analysis: A natural approach to data exploration": ["LF Costa"], "A systematic comparison of supervised classifiers": ["FA Rodrigues", "LF Costa"], "Complex networks analysis of manual and machine translations": ["MGV Nunes"], "Using metrics from complex networks to evaluate machine translation": ["LF Costa"], "Enriching complex networks with word embeddings for detecting mild cognitive impairment from speech transcripts": ["SM Aluisio"], "Representation of texts as complex networks: a mesoscopic approach": ["DR Amancio", "LF Costa"], "AI-assisted tools for scientific review writing: Opportunities and cautions": ["OM Bruno", "ON Oliveira Jr"], "Correlations between climate network and relief data": ["J Kurths"], "Recency predicts bursts in the evolution of author citations": ["S Fortunato"], "Using network analysis and large-language models to obtain a landscape of the literature on dressing materials for wound healing: The predominance of chitosan and other …": ["MCF Oliveira", "M Bardosova", "ON Oliveira Jr"], "Redes complexas no processamento de língua natural do português": ["ON Oliveira Jr"]};
   /* Redraws the network from the Google Scholar data loaded by the page: people already drawn stay in place,
@@ -150,14 +150,14 @@
   });
   /* Puts the label in the nearest free spot: off lit dots, lit lines, the header text and the menu. */
   function place(i, near) {
-    var m = svg.getScreenCTM(), k = m.a, w = tip.offsetWidth, h = tip.offsetHeight, box = wrap.getBoundingClientRect(), nav = document.querySelector(".top").getBoundingClientRect();
+    var m = svg.getScreenCTM(), k = m.a, w = tip.offsetWidth, h = tip.offsetHeight, box = wrap.getBoundingClientRect();
     var sx = function (x) { return x * k + m.e; }, sy = function (y) { return y * m.d + m.f; };
     var cx = sx(P[i][0]), cy = sy(P[i][1]), own = P[i][2] * k + 7, pts = [], rects = [], spots = [];
     P.forEach(function (p, n) { if (near[n]) pts.push([sx(p[0]), sy(p[1]), p[2] * k + 4, 50]); });
     L.forEach(function (l, n) { if (l[0] === i || l[1] === i) S[n].forEach(function (p) { pts.push([sx(p[0]), sy(p[1]), 3, 1]); }); });
     pts = pts.filter(function (p) { return p[1] > box.top - 9 && p[1] < box.bottom + 9; });
-    [].forEach.call(document.querySelectorAll(".mast h1,.mast p,#nav a,.net-cites"), function (e) { var r = e.getBoundingClientRect(); if (r.width) rects.push(r); });
-    for (var y = Math.max(4, box.top + 4); y + h <= nav.bottom - 1; y += 6) for (var x = box.left + 8; x + w <= document.documentElement.clientWidth - 8; x += 6) {
+    [].forEach.call(document.querySelectorAll(".co-t h2,.co-t p,.co-p"), function (e) { var r = e.getBoundingClientRect(); if (r.width) rects.push(r); });
+    for (var y = Math.max(4, box.top + 4); y + h <= box.bottom - 4; y += 6) for (var x = box.left + 8; x + w <= document.documentElement.clientWidth - 8; x += 6) {
       var d = Math.hypot(Math.max(x - cx, 0, cx - x - w), Math.max(y - cy, 0, cy - y - h));
       if (d >= own) spots.push([d, x, y]);
     }
@@ -172,43 +172,67 @@
     if (!best) best = [0, Math.max(8, cx - w / 2), cy + own];
     tip.style.left = best[1] + scrollX + "px"; tip.style.top = best[2] + scrollY + "px";
   }
-  /* Papers and citations with each person, counted from the Google Scholar data loaded by the page. */
-  var data = window.SCHOLAR || {}, pubs = (data.publications || []).map(function (p) { return [(p.authors_full || p.authors || "").split(",").map(function (a) { return a.trim(); }).concat(FULL[p.title] || []), +p.citations || 0]; });
+  /* Papers with each person, counted from the Google Scholar data loaded by the page. */
+  var data = window.SCHOLAR || {}, pubs = (data.publications || []).map(function (p) { return [(p.authors_full || p.authors || "").split(",").map(function (a) { return a.trim(); }).concat(FULL[p.title] || []), +p.citations || 0, p.title, p.url]; });
   /* Joint papers only: theses listed with the student as sole author are left out. */
   var mine = dots.filter(function (d) { return d.dataset.me; })[0].dataset.a.split("|").concat("TTJDR Amancio");
   pubs = pubs.filter(function (p) { return p[0].some(function (x) { return mine.indexOf(x) >= 0; }); });
+  /* Joint papers, citations and h-index with each person (for the site owner: totals of the profile). */
+  function hindex(l) { l = l.slice().sort(function (a, b) { return b - a; }); var h = 0; while (h < l.length && l[h] > h) h++; return h; }
   var stats = dots.map(function (d) {
-    var a = d.dataset.a.split("|"), n = 0, c = 0;
-    if (d.dataset.me) return [0, data.metrics ? data.metrics.citations.all : 0];
-    pubs.forEach(function (p) { if (p[0].some(function (x) { return a.indexOf(x) >= 0; })) { n++; c += p[1]; } });
-    return [n, c];
+    var a = d.dataset.a.split("|"), l = pubs.filter(function (p) { return p[0].some(function (x) { return a.indexOf(x) >= 0; }); }), m = data.metrics;
+    if (d.dataset.me) return { n: (data.publications || []).length, c: m ? m.citations.all : 0, h: m ? m.h_index.all : 0, l: [] };
+    return { n: l.length, c: l.reduce(function (s, p) { return s + p[1]; }, 0), h: hindex(l.map(function (p) { return p[1]; })), l: l };
   });
-  var cites = document.createElement("div"); cites.className = "net-cites"; cites.hidden = true; document.querySelector(".top .w").appendChild(cites);
-  function count(i) {
-    var n = stats[i][0], c = stats[i][1], b = document.createElement("b");
-    cites.hidden = !pubs.length; b.textContent = c.toLocaleString("en-US"); cites.textContent = "";
-    cites.appendChild(b); cites.appendChild(document.createTextNode((c === 1 ? " citation" : " citations") + (dots[i].dataset.me ? " in total" : n === 1 ? " in the joint paper" : " in joint papers")));
+  /* Read by scripts/write_collaborations.py, which updates the texts when the joint papers change. */
+  window.NETWORK = dots.map(function (d, i) { return { n: d.dataset.n, me: d.dataset.me, p: stats[i].l.map(function (p) { return p[3]; }) }; }).filter(function (d) { return !d.me; });
+  /* Panel: numbers and a text about the collaboration (assets/collaborations.js, or data/collaborations-auto.js when it was
+     updated later); without a text, the most cited joint papers. */
+  var panel = wrap.querySelector(".co-p"), TEXTS = window.COLLABORATIONS || {}, NEWER = window.COLLABORATIONS_AUTO || {};
+  Object.keys(NEWER).forEach(function (k) { var v = NEWER[k]; if (v.s && v.w) TEXTS[k] = { n: v.n || (TEXTS[k] || {}).n, s: v.s, w: v.w }; });
+  function el(tag, text, cls) { var e = document.createElement(tag); e.textContent = text; if (cls) e.className = cls; return e; }
+  function fillPanel(i) {
+    var s = stats[i], own = dots[i].dataset.me, text = TEXTS[dots[i].dataset.n], dl = document.createElement("dl");
+    panel.textContent = ""; panel.appendChild(el("h3", own ? "Diego Raphael Amancio" : text && text.n || dots[i].dataset.n));
+    [[s.n, own ? "papers" : s.n === 1 ? "joint paper" : "joint papers"], [s.c, own ? "citations" : s.c === 1 ? "joint citation" : "joint citations"], [s.h, own ? "h-index" : "joint h-index"]].forEach(function (v) {
+      var g = document.createElement("div"); g.appendChild(el("dt", v[1])); g.appendChild(el("dd", v[0].toLocaleString("en-US"))); dl.appendChild(g);
+    });
+    if (pubs.length) panel.appendChild(dl);
+    if (own) return;
+    if (text) {
+      panel.appendChild(el("p", text.s)); var why = el("p", " " + text.w, "pub-why"); why.insertBefore(el("strong", "Why it matters."), why.firstChild); panel.appendChild(why); return;
+    }
+    var top = s.l.slice().sort(function (a, b) { return b[1] - a[1]; }).slice(0, 2).map(function (p) { return "\u201c" + p[2] + "\u201d"; });
+    if (top.length) panel.appendChild(el("p", (s.n > 2 ? "Joint papers include " : s.n > 1 ? "Joint papers: " : "Joint paper: ") + top.join(" and ") + "."));
   }
+  /* before anyone is chosen, the panel shows the co-author with the highest joint h-index (ties: more joint papers, then citations) */
+  if (pubs.length) fillPanel(stats.reduce(function (b, s, i) { return !dots[i].dataset.me && (b < 0 || (s.h - stats[b].h || s.n - stats[b].n || s.c - stats[b].c) > 0) ? i : b; }, -1));
   function show(i) {
     if (i === cur) return; cur = i;
-    svg.classList.toggle("on", i >= 0); tip.hidden = i < 0; cites.hidden = true;
+    svg.classList.toggle("on", i >= 0); tip.hidden = i < 0;
     if (i < 0) { dots.forEach(function (d) { d.classList.remove("me"); }); return; }
     var near = {}; near[i] = 1;
     L.forEach(function (l, k) { var on = l[0] === i || l[1] === i; lines[k].classList.toggle("hi", on); if (on) near[l[0]] = near[l[1]] = 1; });
     dots.forEach(function (d, k) { d.classList.toggle("hi", !!near[k]); d.classList.toggle("me", k === i); });
-    var n = stats[i][0] || +dots[i].dataset.p; tip.textContent = dots[i].dataset.n;
-    if (n) { var s = document.createElement("span"); s.textContent = n + (n === 1 ? " paper together" : " papers together"); tip.appendChild(s); }
-    count(i); place(i, near);
+    tip.textContent = dots[i].dataset.n;
+    fillPanel(i); place(i, near);
   }
+  var touch = false; /* on touch screens the choice stays while the page scrolls, so the text can be read */
   function find(e) {
-    if (e.target.closest("h1,p")) return show(-1);
+    touch = e.pointerType === "touch"; if (e.target.closest(".co-p")) return; if (e.target.closest("h2,p,.co-c")) return show(-1);
     var m = svg.getScreenCTM(); if (!m) return;
     var x = (e.clientX - m.e) / m.a, y = (e.clientY - m.f) / m.d, best = -1, gap = 12 / m.a;
     P.forEach(function (q, i) { var d = Math.hypot(q[0] - x, q[1] - y) - q[2]; if (d < gap) { gap = d; best = i; } });
     show(best);
   }
-  if (document.documentElement.getAttribute("data-net") === "8") return; /* decorative mesh: no interaction */
   wrap.addEventListener("pointermove", find); wrap.addEventListener("pointerdown", find);
-  wrap.addEventListener("pointerleave", function () { show(-1); }); addEventListener("scroll", function () { show(-1); }, { passive: true });
+  wrap.addEventListener("pointerleave", function (e) { if (e.pointerType !== "touch") show(-1); }); addEventListener("scroll", function () { if (!touch) show(-1); }, { passive: true });
+  /* Colours chosen by the visitor, kept in this browser. */
+  var root = document.documentElement, picks = [].slice.call(wrap.querySelectorAll(".co-c button"));
+  function mark() { picks.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.c === root.getAttribute("data-net"))); }); }
+  mark();
+  picks.forEach(function (b) {
+    b.addEventListener("click", function () { root.setAttribute("data-net", b.dataset.c); mark(); try { localStorage.setItem("net-palette", b.dataset.c); } catch (e) {} });
+  });
 })();
 

@@ -300,4 +300,7 @@ if __name__ == "__main__":
         main()
     except Exception as exc:  # never lose the daily update because of this step
         print(f"::warning::Texts not updated: {type(exc).__name__}: {exc}")
+    import write_collaborations  # after the papers, so that their new texts are used
+
+    write_collaborations.main()
     sys.exit(0)
