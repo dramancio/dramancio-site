@@ -207,6 +207,7 @@
     P.forEach(function (q, i) { var d = Math.hypot(q[0] - x, q[1] - y) - q[2]; if (d < gap) { gap = d; best = i; } });
     show(best);
   }
+  if (document.documentElement.getAttribute("data-net") === "8") return; /* decorative mesh: no interaction */
   wrap.addEventListener("pointermove", find); wrap.addEventListener("pointerdown", find);
   wrap.addEventListener("pointerleave", function () { show(-1); }); addEventListener("scroll", function () { show(-1); }, { passive: true });
 })();
