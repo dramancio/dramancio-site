@@ -47,6 +47,9 @@ You receive all their joint papers (year, title and, when known, a summary and w
 Start with "We".
 - why_it_matters: one or two sentences on the importance of this work as a whole.
 
+Each of the two texts must make sense when read alone. In why_it_matters, name the subject again: never start with "It", "This" or "They", \
+and never write "this measure", "these maps", "the tutorial" or similar for something explained only in the summary.
+
 All texts on the page have the same size, whatever the number of papers: the summary must have 420 to 470 characters with spaces \
 (about 70 words) and why_it_matters 150 to 185 characters (about 28 words). With one or two papers, reach this size by explaining \
 in plain words the question, the method and the findings, never by adding claims.
