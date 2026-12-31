@@ -30,11 +30,11 @@ window.SCHOLAR = {
       "year": 2018
     },
     {
-      "count": 335,
+      "count": 334,
       "year": 2019
     },
     {
-      "count": 483,
+      "count": 482,
       "year": 2020
     },
     {
@@ -46,19 +46,19 @@ window.SCHOLAR = {
       "year": 2022
     },
     {
-      "count": 489,
+      "count": 490,
       "year": 2023
     },
     {
-      "count": 597,
+      "count": 598,
       "year": 2024
     },
     {
-      "count": 822,
+      "count": 825,
       "year": 2025
     },
     {
-      "count": 813,
+      "count": 809,
       "year": 2026
     }
   ],
@@ -71,8 +71,8 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5715,
-      "recent": 3896
+      "all": 5716,
+      "recent": 3898
     },
     "h_index": {
       "all": 42,
@@ -89,7 +89,7 @@ window.SCHOLAR = {
     {
       "authors": "MZ Rodriguez, CH Comin, D Casanova, OM Bruno, DR Amancio, ...",
       "authors_full": "MZ Rodriguez, CH Comin, D Casanova, OM Bruno, DR Amancio, LF Costa, FA Rodrigues",
-      "citations": 1004,
+      "citations": 1005,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2509939591200642660",
       "paper_url": "https://doi.org/10.1371/journal.pone.0210236",
       "title": "Clustering algorithms: A comparative approach",
@@ -100,7 +100,7 @@ window.SCHOLAR = {
     {
       "authors": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, ...",
       "authors_full": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, LF Costa",
-      "citations": 1000,
+      "citations": 999,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7240387186576415045,2689030618436194712,2125681537794154538",
       "paper_url": "https://doi.org/10.1145/3447755",
       "title": "Principal component analysis: A natural approach to data exploration",
@@ -121,7 +121,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "FN Silva, DR Amancio, M Bardosova, LF Costa, ON Oliveira Jr",
-      "citations": 150,
+      "citations": 149,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=154570958804332084,14539774399710479618",
       "paper_url": "http://www.sciencedirect.com/science/article/pii/S1751157715301966",
       "title": "Using network science and text analytics to produce surveys in a scientific topic",
@@ -211,7 +211,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "CH Comin, T Peron, FN Silva, DR Amancio, FA Rodrigues, LF Costa",
-      "citations": 83,
+      "citations": 84,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3900009399712267932",
       "paper_url": "https://doi.org/10.1016/j.physrep.2020.03.002",
       "title": "Complex systems: Features, similarity and connectivity",
@@ -342,6 +342,16 @@ window.SCHOLAR = {
       "year": 2011
     },
     {
+      "authors": "TC Silva, PVB Wilhelm, DR Amancio",
+      "citations": 56,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15986383655788540964",
+      "paper_url": "https://doi.org/10.1016/j.physa.2024.129977",
+      "title": "Machine learning and economic forecasting: The role of international trade networks",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:MLfJN-KU85MC",
+      "venue": "Physica A: Statistical Mechanics and its Applications 649, 129977",
+      "year": 2024
+    },
+    {
       "authors": "LB dos Santos, EA Corrêa Jr, ON Oliveira Jr, DR Amancio, LL Mansur, ...",
       "authors_full": "LB dos Santos, EA Corrêa Jr, ON Oliveira Jr, DR Amancio, LL Mansur, SM Aluisio",
       "citations": 56,
@@ -351,16 +361,6 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:5ugPr518TE4C",
       "venue": "arXiv preprint arXiv:1704.08088",
       "year": 2017
-    },
-    {
-      "authors": "TC Silva, PVB Wilhelm, DR Amancio",
-      "citations": 55,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15986383655788540964",
-      "paper_url": "https://doi.org/10.1016/j.physa.2024.129977",
-      "title": "Machine learning and economic forecasting: The role of international trade networks",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:MLfJN-KU85MC",
-      "venue": "Physica A: Statistical Mechanics and its Applications 649, 129977",
-      "year": 2024
     },
     {
       "authors": "C Akimushkin, DR Amancio, ON Oliveira Jr",
@@ -424,16 +424,6 @@ window.SCHOLAR = {
       "year": 2012
     },
     {
-      "authors": "VQ Marinho, G Hirst, DR Amancio",
-      "citations": 49,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10443755862042488733,7224346328526869345",
-      "paper_url": "https://doi.org/10.1109/bracis.2016.071",
-      "title": "Authorship attribution via network motifs identification",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:3s1wT3WcHBgC",
-      "venue": "2016 5th Brazilian conference on intelligent systems (BRACIS), 355-360",
-      "year": 2016
-    },
-    {
       "authors": "HF de Arruda, LF Costa, DR Amancio",
       "citations": 49,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12341169821857263036",
@@ -452,6 +442,16 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:4OULZ7Gr8RgC",
       "venue": "PloS one 13 (3), e0193703",
       "year": 2018
+    },
+    {
+      "authors": "VQ Marinho, G Hirst, DR Amancio",
+      "citations": 48,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10443755862042488733,7224346328526869345",
+      "paper_url": "https://doi.org/10.1109/bracis.2016.071",
+      "title": "Authorship attribution via network motifs identification",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:3s1wT3WcHBgC",
+      "venue": "2016 5th Brazilian conference on intelligent systems (BRACIS), 355-360",
+      "year": 2016
     },
     {
       "authors": "DR Amancio, ON Oliveira Jr, LF Costa",
@@ -658,7 +658,7 @@ window.SCHOLAR = {
     {
       "authors": "FN Silva, A Tandon, DR Amancio, A Flammini, F Menczer, S Milojević, ...",
       "authors_full": "FN Silva, A Tandon, DR Amancio, A Flammini, F Menczer, S Milojević, S Fortunato",
-      "citations": 17,
+      "citations": 18,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12006954240860519162,11577477511106057046",
       "paper_url": "https://doi.org/10.1162/qss_a_00070",
       "title": "Recency predicts bursts in the evolution of author citations",
@@ -1451,5 +1451,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-30T22:33:53Z"
+  "updated_at": "2026-12-31T12:38:12Z"
 };
