@@ -232,7 +232,7 @@
   function mark() { picks.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.c === root.getAttribute("data-net"))); }); }
   mark();
   picks.forEach(function (b) {
-    b.addEventListener("click", function () { root.setAttribute("data-net", b.dataset.c); mark(); try { localStorage.setItem("net-palette", b.dataset.c); } catch (e) {} });
+    b.addEventListener("click", function () { root.setAttribute("data-net", b.dataset.c); mark(); try { localStorage.setItem("net-pick", root.getAttribute("data-day") + ":" + b.dataset.c); } catch (e) {} });
   });
 })();
 

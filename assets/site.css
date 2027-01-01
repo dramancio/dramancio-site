@@ -279,3 +279,8 @@ html .net-tip{position:absolute;z-index:20;pointer-events:none;font-weight:600;f
 @media(max-width:480px){.co-c{gap:8px}.co-c>span{display:none}}
 @media(min-width:1001px) and (max-width:1180px){.logos-contact{gap:20px;justify-content:space-between}.logos-contact .usp{height:36px}.logos-contact .l-icmc{height:50px}.logos-contact .l-nilc{height:37px}}
 @media(max-width:359px){.logos-contact{gap:10px}.logos-contact .usp{height:29px}.logos-contact .l-icmc{height:41px}.logos-contact .l-nilc{height:30px}}
+.logos-contact .l-icmc{transform:translateY(8%)}
+.logos-contact .l-nilc{transform:translateY(-11%)}
+.chart-proj{opacity:0;transition:opacity .15s}.chart-proj.on{opacity:1}
+@media(max-width:480px){.chart-card figcaption{position:relative}.chart-proj{position:absolute;left:0;top:100%}}
+html:root{--bar:#6b7076}

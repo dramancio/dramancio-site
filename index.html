@@ -19,10 +19,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=1231e">
+<link rel="stylesheet" href="assets/site.css?v=0101f">
 <meta name="theme-color" content="#191b1e">
 <script>/* Colours of the co-author network: the visitor's choice or, without one, cool (3). */
-(function (r) { var s; try { s = localStorage.getItem("net-palette"); } catch (e) {} r.setAttribute("data-net", /^[1-7]$/.test(s) ? s : 3); })(document.documentElement);</script>
+/* Colours of the network: one of three defaults per day (Cool, Soft, Copper); a visitor's own choice lasts for that day */
+(function (r) { var t = new Date(), d = Math.floor(Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) / 864e5), s; try { s = localStorage.getItem("net-pick"); } catch (e) {}
+  var m = /^(\d+):([1-7])$/.exec(s || ""); r.setAttribute("data-day", d); r.setAttribute("data-net", m && +m[1] === d ? m[2] : [3, 5, 4][d % 3]); })(document.documentElement);</script>
 </head>
 <body>
 <div class="mast-wrap"><header class="mast w" id="top" data-hero><h1>Diego Raphael Amancio</h1><p class="role">Associate Professor of Computer Science</p><p class="affil">Núcleo Interinstitucional de Linguística Computacional (NILC)<br>Instituto de Ciências Matemáticas e de Computação (ICMC)<br>Universidade de São Paulo · São Carlos, Brazil</p><p class="quick"><a href="https://scholar.google.com/citations?user=WHdCNq0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a href="http://lattes.cnpq.br/8763967270082717" target="_blank" rel="noopener">Lattes</a></p><div class="mesh" aria-hidden="true"></div></header></div>
@@ -238,10 +240,10 @@
 <script src="assets/grants.js"></script>
 <script src="data/summaries.js"></script>
 <script src="data/summaries-auto.js"></script>
-<script src="assets/app.js"></script>
+<script src="assets/app.js?v=0101"></script>
 <script src="assets/nav.js?v=1231"></script>
 <script src="assets/collaborations.js?v=1230h"></script>
 <script src="data/collaborations-auto.js"></script>
-<script src="assets/network.js?v=1230h"></script>
+<script src="assets/network.js?v=0101"></script>
 </body>
 </html>

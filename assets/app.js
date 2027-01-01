@@ -133,16 +133,13 @@
     var max = Math.max.apply(null, rows.map(function (r) { return r.count; }));
     var thisYear = new Date().getFullYear();
     var projected = projectYearEnd(rows[rows.length - 1]);
-    if (projected) max = Math.max(max, projected);
     var step = niceStep(max, 4);
     var niceMax = Math.ceil(max / step) * step;
     var slot = (W - left - right) / rows.length;
     var bw = Math.min(46, slot * 0.58);
     var y = function (v) { return top + plotH * (1 - v / niceMax); };
 
-    var svg = '<svg viewBox="0 0 ' + W + " " + H + '" width="' + W + '" height="' + H + '">' +
-      '<defs><pattern id="cites-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">' +
-      '<rect class="hatch-bg" width="5" height="5"/><line class="hatch-line" x1="0" y1="0" x2="0" y2="5"/></pattern></defs>';
+    var svg = '<svg viewBox="0 0 ' + W + " " + H + '" width="' + W + '" height="' + H + '">';
     for (var t = 0; t <= niceMax; t += step) {
       svg += '<line class="' + (t === 0 ? "baseline" : "grid") + '" x1="' + left + '" x2="' + (W - right) + '" y1="' + y(t) + '" y2="' + y(t) + '"/>' +
         '<text class="ylab" x="' + (left - 8) + '" y="' + (y(t) + 4) + '" text-anchor="end">' + fmt(t) + "</text>";
@@ -152,13 +149,11 @@
       var cx = left + slot * i + slot / 2, x = cx - bw / 2, yy = y(r.count), h = H - bottom - yy;
       var partial = r.year === thisYear;
       var proj = partial && projected > r.count;
-      svg += "<g" + (partial ? ' class="partial"' : "") + ">" +
+      svg += "<g" + (proj ? ' class="has-proj"' : "") + ">" +
         '<rect class="bar-hit" tabindex="0" x="' + (cx - slot / 2) + '" y="' + top + '" width="' + slot + '" height="' + plotH + '">' +
         "<title>" + r.year + ": " + fmt(r.count) + " citations" + (partial ? " (year to date)" : "") +
         (proj ? "; projected ≈ " + fmt(projected) + " by year end" : "") + "</title></rect>" +
         '<rect class="bar" x="' + x + '" y="' + yy + '" width="' + bw + '" height="' + Math.max(h, 0) + '" rx="1.5"/>' +
-        (proj ? '<rect class="proj" x="' + x + '" y="' + y(projected) + '" width="' + bw + '" height="' + (yy - y(projected)) + '" rx="1.5"/>' +
-          '<text class="proj-val" x="' + cx + '" y="' + (y(projected) - 6) + '" text-anchor="middle">≈' + fmt(projected) + "</text>" : "") +
         '<text class="val" x="' + cx + '" y="' + (yy - 6) + '" text-anchor="middle">' + fmt(r.count) + "</text></g>";
       if (i % labelEvery === 0 || i === rows.length - 1) {
         svg += '<text class="axis" x="' + cx + '" y="' + (H - 8) + '" text-anchor="middle">' + r.year + "</text>";
@@ -171,8 +166,13 @@
     var caption = document.querySelector(".chart-card figcaption");
     if (caption) {
       caption.innerHTML = '<span class="chart-title">Citations per year, ' + rows[0].year + "–" + lastYear + "</span>" +
-        (lastYear === thisYear ? '<span class="chart-legend"><i class="swatch swatch-partial"></i>' + lastYear + " to date" +
-          (projected ? '<i class="swatch swatch-proj"></i>Projected year end' : "") + "</span>" : "");
+        (el.querySelector(".has-proj") ? '<span class="chart-proj">Projected year end: ≈ ' + fmt(projected) + "</span>" : "");
+      // The projection is shown only while the current year's bar is hovered, focused or tapped.
+      var hit = el.querySelector(".has-proj .bar-hit"), note = caption.querySelector(".chart-proj");
+      if (hit && note) {
+        ["mouseenter", "focus"].forEach(function (ev) { hit.addEventListener(ev, function () { note.classList.add("on"); }); });
+        ["mouseleave", "blur"].forEach(function (ev) { hit.addEventListener(ev, function () { note.classList.remove("on"); }); });
+      }
     }
   }
   chart();
