@@ -1,8 +1,8 @@
-name: Update students (monthly)
+name: Update students (daily)
 
 on:
   schedule:
-    - cron: "17 9 1 * *" # day 1 of every month, 09:17 UTC = 06:17 in Brasília
+    - cron: "17 9 * * *" # every day, 09:17 UTC = 06:17 in Brasília
   workflow_dispatch:
 
 permissions:
