@@ -38,7 +38,7 @@ window.SCHOLAR = {
       "year": 2020
     },
     {
-      "count": 561,
+      "count": 562,
       "year": 2021
     },
     {
@@ -46,19 +46,19 @@ window.SCHOLAR = {
       "year": 2022
     },
     {
-      "count": 490,
+      "count": 491,
       "year": 2023
     },
     {
-      "count": 598,
+      "count": 597,
       "year": 2024
     },
     {
-      "count": 825,
+      "count": 823,
       "year": 2025
     },
     {
-      "count": 809,
+      "count": 813,
       "year": 2026
     }
   ],
@@ -71,8 +71,8 @@ window.SCHOLAR = {
   ],
   "metrics": {
     "citations": {
-      "all": 5716,
-      "recent": 3898
+      "all": 5719,
+      "recent": 3901
     },
     "h_index": {
       "all": 42,
@@ -82,14 +82,14 @@ window.SCHOLAR = {
       "all": 70,
       "recent": 65
     },
-    "since_year": 2021
+    "since_year": 2022
   },
   "profile_url": "https://scholar.google.com/citations?user=WHdCNq0AAAAJ&hl=en",
   "publications": [
     {
       "authors": "MZ Rodriguez, CH Comin, D Casanova, OM Bruno, DR Amancio, ...",
       "authors_full": "MZ Rodriguez, CH Comin, D Casanova, OM Bruno, DR Amancio, LF Costa, FA Rodrigues",
-      "citations": 1005,
+      "citations": 1006,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2509939591200642660",
       "paper_url": "https://doi.org/10.1371/journal.pone.0210236",
       "title": "Clustering algorithms: A comparative approach",
@@ -100,7 +100,7 @@ window.SCHOLAR = {
     {
       "authors": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, ...",
       "authors_full": "FL Gewers, GR Ferreira, HFD Arruda, FN Silva, CH Comin, DR Amancio, LF Costa",
-      "citations": 999,
+      "citations": 1001,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7240387186576415045,2689030618436194712,2125681537794154538",
       "paper_url": "https://doi.org/10.1145/3447755",
       "title": "Principal component analysis: A natural approach to data exploration",
@@ -161,7 +161,7 @@ window.SCHOLAR = {
     },
     {
       "authors": "DR Amancio, EG Altmann, D Rybski, ON Oliveira Jr, LF Costa",
-      "citations": 103,
+      "citations": 104,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8690567468559703950",
       "paper_url": "https://doi.org/10.1371/journal.pone.0067310",
       "title": "Probing the statistical properties of unknown texts: application to the Voynich manuscript",
@@ -848,16 +848,6 @@ window.SCHOLAR = {
       "year": 2013
     },
     {
-      "authors": "GD da Silva, FN Silva, HF de Arruda, BC e Souza, LF Costa, DR Amancio",
-      "citations": 8,
-      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8348000222936195073,8465547049594018456",
-      "paper_url": "https://doi.org/10.1371/journal.pone.0302070",
-      "title": "Using full-text content to characterize and identify best seller books: A study of early 20th-century literature",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:lmc2jWPfTJgC",
-      "venue": "PloS one 19 (4), e0302070",
-      "year": 2024
-    },
-    {
       "authors": "L Guerreiro, FN Silva, DR Amancio",
       "citations": 8,
       "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9502423847409772433,8935897693585651953,10477026716084150016",
@@ -886,6 +876,16 @@ window.SCHOLAR = {
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:N5tVd3kTz84C",
       "venue": "Emerging Markets Finance and Trade 58 (4), 965-996",
       "year": 2022
+    },
+    {
+      "authors": "GD da Silva, FN Silva, HF de Arruda, BC e Souza, LF Costa, DR Amancio",
+      "citations": 7,
+      "cites_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8348000222936195073,8465547049594018456",
+      "paper_url": "https://doi.org/10.1371/journal.pone.0302070",
+      "title": "Using full-text content to characterize and identify best seller books: A study of early 20th-century literature",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=WHdCNq0AAAAJ&pagesize=100&citation_for_view=WHdCNq0AAAAJ:lmc2jWPfTJgC",
+      "venue": "PloS one 19 (4), e0302070",
+      "year": 2024
     },
     {
       "authors": "L Guerreiro, FN Silva, DR Amancio",
@@ -1451,5 +1451,5 @@ window.SCHOLAR = {
   ],
   "scholar_id": "WHdCNq0AAAAJ",
   "source": "Google Scholar",
-  "updated_at": "2026-12-31T12:38:12Z"
+  "updated_at": "2027-01-01T13:04:17Z"
 };
