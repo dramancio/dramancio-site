@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Once a month: compares data/students.js with the supervision list of the public Lattes CV and updates it.
+"""Every day (one request to Lattes): compares data/students.js with the supervision list of the public Lattes CV and updates it.
 
 New student        -> added to "Current students" with initials (no photo is ever fetched) and the topic in English
 Concluded          -> moved to "Past students" (PhD and Master's; undergraduate projects just leave the list)
 No longer in the CV -> removed from "Current students"
-Past, without link -> looks for the thesis in the USP digital library (search at Crossref, check at teses.usp.br)
+Past, without link -> looks for the thesis in the USP digital library (search at Crossref, check at teses.usp.br), only on Mondays or when started by hand
 Everything typed by hand in data/students.js (years, photos, notes, links) is kept."""
 import html
 import json
@@ -21,7 +21,9 @@ import requests
 FILE = Path(__file__).resolve().parent.parent / "data" / "students.js"
 CV = "8763967270082717"
 API = f"https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/busca-curriculo/cv/{CV}/orientacoes?idiomaAplicacao=1"
-HEAD = "/* Students. Updated once a month by scripts/update_students.py; edits made by hand are kept. */\nwindow.STUDENTS = "
+HEAD = "/* Students. Updated every day by scripts/update_students.py; edits made by hand are kept. */\nwindow.STUDENTS = "
+# Full check, with the slow searches: on Mondays and whenever it is not started by the daily schedule.
+FULL = os.environ.get("GITHUB_EVENT_NAME") != "schedule" or date.today().weekday() == 0
 SCHEMA = {"type": "object", "properties": {"title": {"type": "string"}}, "required": ["title"], "additionalProperties": False}
 SYSTEM = ("You translate titles of theses and research projects in computer science from Portuguese into natural academic English. "
           "Keep the meaning exact and add nothing. Use sentence case and no final period. If the title is already in English, only fix the case and spacing. "
@@ -60,7 +62,11 @@ def fetch():
         except (requests.RequestException, ValueError) as exc:
             error = exc
             time.sleep(5 * (attempt + 1))
-    sys.exit(f"::error::Lattes did not answer, list left as it was: {type(error).__name__} {error}")
+    message = f"Lattes did not answer, list left as it was: {type(error).__name__} {error}"
+    if FULL:
+        sys.exit("::error::" + message)
+    print("::warning::" + message)  # an off day at Lattes is not worth an e-mail: tomorrow it tries again
+    sys.exit(0)
 
 
 def translate(title):
@@ -80,7 +86,7 @@ def translate(title):
             raise ValueError("unexpected length")
         return out
     except (anthropic.APIError, ValueError, KeyError, StopIteration) as exc:
-        print(f"::warning::Title not translated, will try again next month: {type(exc).__name__}")
+        print(f"::warning::Title not translated, will try again later: {type(exc).__name__}")
         return ""
 
 
@@ -117,7 +123,7 @@ def thesis(name, lev):
                     if "amancio diego raphael" in norm(supervisors):
                         return "https://doi.org/" + doi, title
     except (requests.RequestException, ValueError, KeyError, IndexError) as exc:
-        print(f"Search for the thesis of {name} failed, will try again next month: {type(exc).__name__}")
+        print(f"Search for the thesis of {name} failed, will try again later: {type(exc).__name__}")
     return "", ""
 
 
@@ -182,7 +188,7 @@ def update(people, records, today):
         people.append(p)
         log.append(f"Added: {p['name']} ({lev}, {p['status']})")
 
-    for p in people:
+    for p in people if FULL else []:
         m = p.get("masters")
         if m and not m.get("link"):
             m["link"], title = thesis(p["name"], "Master’s")
